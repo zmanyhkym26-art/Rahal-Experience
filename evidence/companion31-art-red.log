@@ -1,0 +1,174 @@
+python -B tests/companion31_art.py Artwork.test_previews
+test_previews (__main__.Artwork.test_previews) ... FAIL
+
+======================================================================
+FAIL: test_previews (__main__.Artwork.test_previews)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 35, in test_previews
+    self.assertEqual(b.ev('''[...document.querySelectorAll('[data-act=variant] svg.suhail')]
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .map(svg=>svg.dataset.variant)'''), ['star','fox','foal'], 'missing original Suhail previews')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [] != ['star', 'fox', 'foal']
+
+Second list contains 3 additional elements.
+First extra element 0:
+'star'
+
+- []
++ ['star', 'fox', 'foal'] : missing original Suhail previews
+
+----------------------------------------------------------------------
+Ran 1 test in 0.726s
+
+FAILED (failures=1)
+
+python -B tests/companion31_art.py Artwork.test_previews
+test_previews (__main__.Artwork.test_previews) ... FAIL
+
+======================================================================
+FAIL: test_previews (__main__.Artwork.test_previews)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 37, in test_previews
+    self.assertTrue(b.ev('''(() => {
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+        const ids=[...document.querySelectorAll('[id]')].map(n=>n.id);
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+          })
+          ^^
+    })()'''), 'each original puppet should animate without looping or leaking its Arabic label')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : each original puppet should animate without looping or leaking its Arabic label
+
+----------------------------------------------------------------------
+Ran 1 test in 0.986s
+
+FAILED (failures=1)
+
+python -B tests/companion31_art.py Artwork.test_hidden Artwork.test_motion_opt_out
+test_hidden (__main__.Artwork.test_hidden) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+FAIL
+test_motion_opt_out (__main__.Artwork.test_motion_opt_out) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+
+======================================================================
+FAIL: test_hidden (__main__.Artwork.test_hidden)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 76, in test_hidden
+    self.assertEqual(b.ev("document.querySelectorAll('.suhail').length"),0,'hidden guide must not mount artwork')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3 != 0 : hidden guide must not mount artwork
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.357s
+
+FAILED (failures=1)
+
+python -B tests/companion31_art.py Artwork.test_greeting
+test_greeting (__main__.Artwork.test_greeting) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+FAIL
+
+======================================================================
+FAIL: test_greeting (__main__.Artwork.test_greeting)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 97, in test_greeting
+    self.assertTrue(b.ev('''document.querySelector('.companion-picker .on .suhail')
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .getAnimations({subtree:true}).some(a=>a.animationName==='suhail-wave' &&
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        a.effect.getTiming().iterations===1 && a.effect.getTiming().delay===0)'''),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        f'{key}: selected preview should play one full wave, not start halfway through it')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : fox: selected preview should play one full wave, not start halfway through it
+
+----------------------------------------------------------------------
+Ran 1 test in 0.756s
+
+FAILED (failures=1)
+
+python -B tests/companion31_art.py Artwork.test_writing_attention
+test_writing_attention (__main__.Artwork.test_writing_attention) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+FAIL
+
+======================================================================
+FAIL: test_writing_attention (__main__.Artwork.test_writing_attention)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 115, in test_writing_attention
+    self.assertTrue(b.ev('''joint.getAnimations().some(a=>a.transitionProperty==='translate' &&
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        a.effect.getTiming().duration<=400)'''), 'focus should gently lower the head')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : focus should gently lower the head
+
+----------------------------------------------------------------------
+Ran 1 test in 0.907s
+
+FAILED (failures=1)
+
+python -B tests/companion31_art.py Artwork.test_writing_attention
+test_writing_attention (__main__.Artwork.test_writing_attention) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+FAIL
+
+======================================================================
+FAIL: test_writing_attention (__main__.Artwork.test_writing_attention)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 115, in test_writing_attention
+    self.assertTrue(b.ev('''joint.getAnimations().some(a=>a.transitionProperty==='translate' &&
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        a.effect.getTiming().duration<=400)'''), 'focus should gently lower the head')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : focus should gently lower the head
+
+----------------------------------------------------------------------
+Ran 1 test in 0.863s
+
+FAILED (failures=1)
+
+python -B tests/companion31_art.py Artwork.test_feedback
+test_feedback (__main__.Artwork.test_feedback) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+FAIL
+
+======================================================================
+FAIL: test_feedback (__main__.Artwork.test_feedback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 141, in test_feedback
+    self.assertTrue(b.ev('''joint.getAnimations().some(a=>a.animationName &&
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        a.effect.getTiming().iterations===1 && a.effect.getTiming().duration<=600)'''),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        f'one head gesture on {mood} feedback')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : one head gesture on gentle feedback
+
+----------------------------------------------------------------------
+Ran 1 test in 1.219s
+
+FAILED (failures=1)
+
+python -B tests/companion31_art.py Artwork.test_studio
+test_studio (__main__.Artwork.test_studio) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+FAIL
+
+======================================================================
+FAIL: test_studio (__main__.Artwork.test_studio)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31_art.py", line 160, in test_studio
+    self.assertIn(status,caption)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 'المعتمد' not found in 'A\nالنجم الذهبي'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.950s
+
+FAILED (failures=1)
+

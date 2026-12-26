@@ -1,0 +1,44 @@
+node --test tests/import31.test.cjs
+Exit: 0
+TAP version 13
+# { accepted: false, stored: 0, usable: true }
+# mutations 127 false accepts 0 []
+# Subtest: missing progress.en.recent is rejected before committing any bytes
+ok 1 - missing progress.en.recent is rejected before committing any bytes
+  ---
+  duration_ms: 20.3355
+  ...
+# Subtest: valid running import survives re-open and can be answered, summarized and saved
+ok 2 - valid running import survives re-open and can be answered, summarized and saved
+  ---
+  duration_ms: 31.6199
+  ...
+# Subtest: critical fields, types, relationships, IDs, schedule, session, and rewards are guarded atomically
+ok 3 - critical fields, types, relationships, IDs, schedule, session, and rewards are guarded atomically
+  ---
+  duration_ms: 136.5547
+  ...
+# Subtest: existing progress cannot be replaced; invalid local bytes and failed write leave stored data intact
+ok 4 - existing progress cannot be replaced; invalid local bytes and failed write leave stored data intact
+  ---
+  duration_ms: 4.5965
+  ...
+# Subtest: only a bounded unambiguous payload can enter a new profile; no stale write, no quota leakage
+ok 5 - only a bounded unambiguous payload can enter a new profile; no stale write, no quota leakage
+  ---
+  duration_ms: 10.4367
+  ...
+# Subtest: V3.0 migration: preserve counters and draft but do not let a later easy win hide writing
+ok 6 - V3.0 migration: preserve counters and draft but do not let a later easy win hide writing
+  ---
+  duration_ms: 16.1747
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 475.2073

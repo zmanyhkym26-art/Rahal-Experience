@@ -1,0 +1,45 @@
+TMPDIR='<home>/Documents/Codex/2026-12-16/hermes-agent/data/cache/scratch' PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 python tests/browser.py
+Exit: 0
+PASS No write on startup 
+PASS Zero streak and XP on empty profile 
+PASS Draft, hint flag and seed survive reload 
+PASS Age vs visual mode, no lost draft after preferences 
+PASS Focus returned on Escape 
+PASS Independent attempts by language and track 
+PASS Helpful feedback after typo 
+PASS No second check after answer 
+PASS Last station is not a full lesson 
+PASS Results survive refresh 
+PASS Assisted answer not mastered in family view [1, 0, 0]
+PASS Weaker replay preserves independent mastery, no duplicate XP 20
+PASS Missing audio offers text 
+PASS No credit for a silent guess 
+PASS Transcript counts as support even after closing 
+PASS en placement cannot credit mastery or modify review 
+PASS en multi-skill lesson with transcript and three-turn conversation 
+PASS en stage test has 15 items and recorded result 
+PASS en story check 
+PASS zh placement cannot credit mastery or modify review 
+PASS zh multi-skill lesson with transcript and three-turn conversation 
+PASS zh stage test has 15 items and recorded result 
+PASS zh story check 
+PASS Reject incorrect first stroke 
+PASS Correct stroke sequence 
+PASS Four tones fallback 
+PASS Dictionary search 
+PASS Card flip 
+PASS Catalogue lesson complete 
+PASS Adult hides guide and decorations, progress persists 
+PASS Profile still writable 
+PASS Existing profile rejects import 
+PASS Fresh device restores checkpoint 
+PASS Restored exact attempt, answer and serial 
+PASS No uncaught runtime errors []
+PASS No external assets 
+PASS getItem error: session usable, storage locked 
+PASS Intact stored bytes on getItem 
+PASS setItem error: session usable, storage locked 
+PASS Intact stored bytes on setItem 
+PASS Recovery returns to saved attempt 
+PASS Bad JSON not replaced 
+PASSED 42

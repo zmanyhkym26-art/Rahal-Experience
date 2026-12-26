@@ -1,0 +1,455 @@
+node --test tests/*.test.cjs tests/*.test.mjs
+Exit: 1
+TAP version 13
+# Subtest: actual age is independent of appearance, language level, achievements and attempts
+ok 1 - actual age is independent of appearance, language level, achievements and attempts
+  ---
+  duration_ms: 10.5975
+  ...
+# Subtest: unknown age fails closed; four default session lengths, no birth date
+ok 2 - unknown age fails closed; four default session lengths, no birth date
+  ---
+  duration_ms: 0.9226
+  ...
+# Subtest: an early review cannot certify retention or postpone the next due day
+ok 3 - an early review cannot certify retention or postpone the next due day
+  ---
+  duration_ms: 14.4798
+  ...
+# Subtest: a due review moves forward exactly once, even with two fresh commits
+ok 4 - a due review moves forward exactly once, even with two fresh commits
+  ---
+  duration_ms: 1.4648
+  ...
+# Subtest: a supported success earns only practice, not mastery XP
+ok 5 - a supported success earns only practice, not mastery XP
+  ---
+  duration_ms: 1.1651
+  ...
+# Subtest: only the first independent success pays XP and stars; an error pays nothing
+ok 6 - only the first independent success pays XP and stars; an error pays nothing
+  ---
+  duration_ms: 2.2573
+  ...
+# Subtest: event IDs are language-local, permanent, and idempotent across JSON restores
+ok 7 - event IDs are language-local, permanent, and idempotent across JSON restores
+  ---
+  duration_ms: 2.8086
+  ...
+# Subtest: games give capped practice only; exams and placement give nothing or affect scheduling
+ok 8 - games give capped practice only; exams and placement give nothing or affect scheduling
+  ---
+  duration_ms: 1.6664
+  ...
+# Subtest: summary separates recall, comprehension, application, completion and later recall
+ok 9 - summary separates recall, comprehension, application, completion and later recall
+  ---
+  duration_ms: 2.194
+  ...
+# Subtest: due IDs are oldest first and spaced by 1/3/7/14/30 civil days from actual success
+ok 10 - due IDs are oldest first and spaced by 1/3/7/14/30 civil days from actual success
+  ---
+  duration_ms: 45.0634
+  ...
+# Subtest: a due miss or supported review restarts at one day without losing prior mastery
+ok 11 - a due miss or supported review restarts at one day without losing prior mastery
+  ---
+  duration_ms: 1.8422
+  ...
+# Subtest: clock rollback cannot grant credit, move a due date, or consume an event
+ok 12 - clock rollback cannot grant credit, move a due date, or consume an event
+  ---
+  duration_ms: 2.3867
+  ...
+# Subtest: today counts distinct successes, and streak gives yesterday grace but not missed days
+ok 13 - today counts distinct successes, and streak gives yesterday grace but not missed days
+  ---
+  duration_ms: 2.1795
+  ...
+# Subtest: review queue deduplicates due and unresolved work and removes recovered repeats
+ok 14 - review queue deduplicates due and unresolved work and removes recovered repeats
+  ---
+  duration_ms: 1.8306
+  ...
+# Subtest: skill rows count distinct items and best independent work, with errors and support per commit
+ok 15 - skill rows count distinct items and best independent work, with errors and support per commit
+  ---
+  duration_ms: 1.4859
+  ...
+# Subtest: difficulty moves gradually with recent independent work, not age, XP or repeats
+ok 16 - difficulty moves gradually with recent independent work, not age, XP or repeats
+  ---
+  duration_ms: 2.5867
+  ...
+# Subtest: invalid dates, malformed flags, empty IDs or unsupported labels cannot change a profile
+ok 17 - invalid dates, malformed flags, empty IDs or unsupported labels cannot change a profile
+  ---
+  duration_ms: 3.5472
+  ...
+# Subtest: opaque IDs remain distinct after serialization even when they match inherited names
+ok 18 - opaque IDs remain distinct after serialization even when they match inherited names
+  ---
+  duration_ms: 1.563
+  ...
+# Subtest: fresh top-level value types survive recording and JSON round trips for the V3 storage validator
+ok 19 - fresh top-level value types survive recording and JSON round trips for the V3 storage validator
+  ---
+  duration_ms: 1.521
+  ...
+# Subtest: an unrepresentable next due date never becomes an already overdue item
+ok 20 - an unrepresentable next due date never becomes an already overdue item
+  ---
+  duration_ms: 0.816
+  ...
+# Subtest: golden wayfinder has a complete silhouette, expressive face and travel gear
+ok 21 - golden wayfinder has a complete silhouette, expressive face and travel gear
+  ---
+  duration_ms: 14.1386
+  ...
+# Subtest: fennec and Arabian foal have species-specific outlines as well as shared insignia
+ok 22 - fennec and Arabian foal have species-specific outlines as well as shared insignia
+  ---
+  duration_ms: 9.9396
+  ...
+# Subtest: all 33 performances have distinct gestures, meaningful props and independent SVG references
+ok 23 - all 33 performances have distinct gestures, meaningful props and independent SVG references
+  ---
+  duration_ms: 61.1178
+  ...
+# Subtest: unrecognized inputs render a safe default
+ok 24 - unrecognized inputs render a safe default
+  ---
+  duration_ms: 6.1686
+  ...
+# Subtest: studio is an offline Arabic comparison linked to the local application
+ok 25 - studio is an offline Arabic comparison linked to the local application
+  ---
+  duration_ms: 7.0466
+  ...
+# Subtest: five stages, 60 lessons in both languages, word keys reversible across stages
+ok 26 - five stages, 60 lessons in both languages, word keys reversible across stages
+  ---
+  duration_ms: 52.8292
+  ...
+# Subtest: more demanding prompts as performance improves; no age input
+ok 27 - more demanding prompts as performance improves; no age input
+  ---
+  duration_ms: 1.8273
+  ...
+# Subtest: stable id correct at shuffled positions, both multi-step dialogues and marked pinyin
+ok 28 - stable id correct at shuffled positions, both multi-step dialogues and marked pinyin
+  ---
+  duration_ms: 2.5884
+  ...
+# Subtest: no writing solution leaked by localized prompt, no accidental punctuation rejection
+ok 29 - no writing solution leaked by localized prompt, no accidental punctuation rejection
+  ---
+  duration_ms: 0.8061
+  ...
+# Subtest: reject an invalid checkpoint before inserting an unfinished result
+ok 30 - reject an invalid checkpoint before inserting an unfinished result
+  ---
+  duration_ms: 15.9952
+  ...
+# Subtest: reject impossible placement stage, invalid exam score, unknown path and unchecked history values
+ok 31 - reject impossible placement stage, invalid exam score, unknown path and unchecked history values
+  ---
+  duration_ms: 1.8788
+  ...
+# Subtest: a day rollback cannot issue a lesson completion even with valid answers
+ok 32 - a day rollback cannot issue a lesson completion even with valid answers
+  ---
+  duration_ms: 2.1825
+  ...
+# Subtest: recommendation resolves to the missed item, not an unrelated first question
+ok 33 - recommendation resolves to the missed item, not an unrelated first question
+  ---
+  duration_ms: 3.4082
+  ...
+# Subtest: the five controls are on the illustrated island landing points
+ok 34 - the five controls are on the illustrated island landing points
+  ---
+  duration_ms: 1.8177
+  ...
+# Subtest: cards actually call the vocabulary illustrator
+ok 35 - cards actually call the vocabulary illustrator
+  ---
+  duration_ms: 1.7386
+  ...
+# Subtest: only local subject engines, no outbound calls, commercial menus or links
+not ok 36 - only local subject engines, no outbound calls, commercial menus or links
+  ---
+  duration_ms: 25.8539
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\edge.test.cjs:10:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input was expected to not match the regular expression /\bfetch\s*\(|XMLHttpRequest|WebSocket\(|\b(?:pricing|premium|upgrade|subscription|checkout)\b|اشترك الآن|شراء الآن|اشتراكات|(?:href|src)=["']https?:/i. Input:
+    
+    '/* Never replace a nonempty profile. Parse and validate a detached copy before committing. */\n' +
+      '(()=>{\n' +
+      " const key='rahal.v31.local.1', limit=4000000;\n" +
+      ' function parse(text){\n' +
+      "   if(typeof text!=='string'||text.length>limit||new TextEncoder().encode(text).length>limit)throw Error('size');\n" +
+      '   // JSON.parse alone silently keeps the last occurrence of a duplicate property.\n' +
+      '   const scopes=[];\n' +
+      '   for(const token of text.matchAll(/"(?:[^"\\\\]|\\\\.)*"\\s*:?|[{}\\[\\]]/g)){\n' +
+      '     const part=token[0];\n' +
+      "     if(part==='{'||part==='['){if(scopes.length>=24)throw Error('depth');scopes.push(new Set())}\n" +
+      "     else if(part==='}'||part===']')scopes.pop();\n" +
+      "     else if(part.endsWith(':')){\n" +
+      '       const k=JSON.parse(part.slice(0,-1)),keys=scopes.at(-1);\n' +
+      "       if(!keys||keys.has(k)||['constructor','prototype','__proto__'].includes(k))throw Error('key');keys.add(k);\n" +
+      '     }\n' +
+      '   }\n' +
+      '   return JSON.parse(text);\n' +
+      ' }\n' +
+      " const format=s=>s.schema===31?'rahal.local/3.1':'rahal.local/3';\n" +
+      ' function open(io,fresh,valid){\n' +
+      "   let raw=null,state=fresh(),why='';\n" +
+      '   const prepare=data=>{\n' +
+      "     if(!valid(data))throw Error('invalid');\n" +
+      '     if(state.schema===31&&data.schema===3)data=Learning.upgrade(data);\n' +
+      "     if(!valid(data))throw Error('migration');return data;\n" +
+      '   };\n' +
+      "   try{raw=io().getItem(key);if(raw!==null)state=prepare(parse(raw))}catch{why='read'}\n" +
+      '   const serialize=s=>{\n' +
+      "     if(!valid(s))throw Error('state');const text=JSON.stringify(s);const check=parse(text);\n" +
+      "     if(!valid(check)||new TextEncoder().encode(text).length>limit-100)throw Error('roundtrip');return text;\n" +
+      '   };\n' +
+      '   function commit(next,old){\n' +
+      "     const store=io();if(store.getItem(key)!==old){why='conflict';return false}\n" +
+      '     if(next!==old)store.setItem(key,next);\n' +
+      "     if(store.getItem(key)!==next){why='conflict';return false}\n" +
+      '     raw=next;return true;\n' +
+      '   }\n' +
+      '   return {state,pack(){return JSON.stringify({format:format(state),state})},\n' +
+      '     restore(text){\n' +
+      '       if(why||raw!==null)return false;\n' +
+      '       try{\n' +
+      '         const e=parse(text);if(!e||Object.keys(e).length!==2||!e.state||e.format!==format(e.state))return false;\n' +
+      '         const candidate=prepare(e.state);const serialized=serialize(candidate);\n' +
+      '         if(!commit(serialized,null))return false;\n' +
+      '         Object.assign(state,candidate);return true;\n' +
+      '       }catch{return false}\n' +
+      '     },get blocked(){return !!why},get reason(){return why},save(){\n' +
+      '       if(why)return false;\n' +
+      "       try{return commit(serialize(state),raw)}catch{why='write';return false}\n" +
+      '     }}\n' +
+      ' }\n' +
+      ' globalThis.StorageV3={open,key};\n' +
+      '})();\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    /* Never replace a nonempty profile. Parse and validate a detached copy before committing. */
+    (()=>{
+     const key='rahal.v31.local.1', limit=4000000;
+     function parse(text){
+       if(typeof text!=='string'||text.length>limit||new TextEncoder().encode(text).length>limit)throw Error('size');
+       // JSON.parse alone silently keeps the last occurrence of a duplicate property.
+       const scopes=[];
+       for(const token of text.matchAll(/"(?:[^"\\]|\\.)*"\s*:?|[{}\[\]]/g)){
+         const part=token[0];
+         if(part==='{'||part==='['){if(scopes.length>=24)throw Error('depth');scopes.push(new Set())}
+         else if(part==='}'||part===']')scopes.pop();
+         else if(part.endsWith(':')){
+           const k=JSON.parse(part.slice(0,-1)),keys=scopes.at(-1);
+           if(!keys||keys.has(k)||['constructor','prototype','__proto__'].includes(k))throw Error('key');keys.add(k);
+         }
+       }
+       return JSON.parse(text);
+     }
+     const format=s=>s.schema===31?'rahal.local/3.1':'rahal.local/3';
+     function open(io,fresh,valid){
+       let raw=null,state=fresh(),why='';
+       const prepare=data=>{
+         if(!valid(data))throw Error('invalid');
+         if(state.schema===31&&data.schema===3)data=Learning.upgrade(data);
+         if(!valid(data))throw Error('migration');return data;
+       };
+       try{raw=io().getItem(key);if(raw!==null)state=prepare(parse(raw))}catch{why='read'}
+       const serialize=s=>{
+         if(!valid(s))throw Error('state');const text=JSON.stringify(s);const check=parse(text);
+         if(!valid(check)||new TextEncoder().encode(text).length>limit-100)throw Error('roundtrip');return text;
+       };
+       function commit(next,old){
+         const store=io();if(store.getItem(key)!==old){why='conflict';return false}
+         if(next!==old)store.setItem(key,next);
+         if(store.getItem(key)!==next){why='conflict';return false}
+         raw=next;return true;
+       }
+       return {state,pack(){return JSON.stringify({format:format(state),state})},
+         restore(text){
+           if(why||raw!==null)return false;
+           try{
+             const e=parse(text);if(!e||Object.keys(e).length!==2||!e.state||e.format!==format(e.state))return false;
+             const candidate=prepare(e.state);const serialized=serialize(candidate);
+             if(!commit(serialized,null))return false;
+             Object.assign(state,candidate);return true;
+           }catch{return false}
+         },get blocked(){return !!why},get reason(){return why},save(){
+           if(why)return false;
+           try{return commit(serialize(state),raw)}catch{why='write';return false}
+         }}
+     }
+     globalThis.StorageV3={open,key};
+    })();
+    
+  operator: 'doesNotMatch'
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\edge.test.cjs:10:220)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# { accepted: false, stored: 0, usable: true }
+# mutations 127 false accepts 0 []
+# Subtest: missing progress.en.recent is rejected before committing any bytes
+ok 37 - missing progress.en.recent is rejected before committing any bytes
+  ---
+  duration_ms: 22.9868
+  ...
+# Subtest: valid running import survives re-open and can be answered, summarized and saved
+ok 38 - valid running import survives re-open and can be answered, summarized and saved
+  ---
+  duration_ms: 24.224
+  ...
+# Subtest: critical fields, types, relationships, IDs, schedule, session, and rewards are guarded atomically
+ok 39 - critical fields, types, relationships, IDs, schedule, session, and rewards are guarded atomically
+  ---
+  duration_ms: 111.4415
+  ...
+# Subtest: existing progress cannot be replaced; invalid local bytes and failed write leave stored data intact
+ok 40 - existing progress cannot be replaced; invalid local bytes and failed write leave stored data intact
+  ---
+  duration_ms: 3.9911
+  ...
+# Subtest: only a bounded unambiguous payload can enter a new profile; no stale write, no quota leakage
+ok 41 - only a bounded unambiguous payload can enter a new profile; no stale write, no quota leakage
+  ---
+  duration_ms: 6.6022
+  ...
+# Subtest: station never a full lesson, replay and double submit rejected
+ok 42 - station never a full lesson, replay and double submit rejected
+  ---
+  duration_ms: 7.512
+  ...
+# Subtest: hint/transcript locked; resume seed, draft and independent attempts across languages, themes and devices
+ok 43 - hint/transcript locked; resume seed, draft and independent attempts across languages, themes and devices
+  ---
+  duration_ms: 9.1279
+  ...
+# Subtest: placement does not record mastery, language levels independent, no retry inflation
+ok 44 - placement does not record mastery, language levels independent, no retry inflation
+  ---
+  duration_ms: 0.6656
+  ...
+# Subtest: feedback recovery is not independent; constrained reward and correct celebration
+ok 45 - feedback recovery is not independent; constrained reward and correct celebration
+  ---
+  duration_ms: 1.8347
+  ...
+# Subtest: no replacement of an unfinished attempt, wrong-language content refused
+ok 46 - no replacement of an unfinished attempt, wrong-language content refused
+  ---
+  duration_ms: 1.3801
+  ...
+# Subtest: failure to read never overwrites the last good session
+ok 47 - failure to read never overwrites the last good session
+  ---
+  duration_ms: 5.7571
+  ...
+# Subtest: malformed or future state stays untouched: 
+ok 48 - malformed or future state stays untouched: 
+  ---
+  duration_ms: 1.3223
+  ...
+# Subtest: malformed or future state stays untouched: {
+ok 49 - malformed or future state stays untouched: {
+  ---
+  duration_ms: 0.3921
+  ...
+# Subtest: malformed or future state stays untouched: null
+ok 50 - malformed or future state stays untouched: null
+  ---
+  duration_ms: 0.7821
+  ...
+# Subtest: malformed or future state stays untouched: []
+ok 51 - malformed or future state stays untouched: []
+  ---
+  duration_ms: 0.5909
+  ...
+# Subtest: malformed or future state stays untouched: {"schema":4}
+ok 52 - malformed or future state stays untouched: {"schema":4}
+  ---
+  duration_ms: 0.564
+  ...
+# Subtest: out of date tab cannot replace newer data
+ok 53 - out of date tab cannot replace newer data
+  ---
+  duration_ms: 3.7254
+  ...
+# Subtest: quota errors lock writes, still permit in-memory practice
+ok 54 - quota errors lock writes, still permit in-memory practice
+  ---
+  duration_ms: 1.1978
+  ...
+# Subtest: a portable checkpoint restores the exact question, transcript state, seed and draft into an empty destination only
+ok 55 - a portable checkpoint restores the exact question, transcript state, seed and draft into an empty destination only
+  ---
+  duration_ms: 3.7276
+  ...
+# Subtest: a classic script can paint the harbor twice without shared paint servers
+ok 56 - a classic script can paint the harbor twice without shared paint servers
+  ---
+  duration_ms: 23.008
+  ...
+# Subtest: oasis: terraced date gardens descend to a spring
+ok 57 - oasis: terraced date gardens descend to a spring
+  ---
+  duration_ms: 2.5824
+  ...
+# Subtest: souk: fluted awnings, spice pyramids and strings of pennants
+ok 58 - souk: fluted awnings, spice pyramids and strings of pennants
+  ---
+  duration_ms: 2.7252
+  ...
+# Subtest: dark sky: an observatory, a telescope, lanterns and a crescent
+ok 59 - dark sky: an observatory, a telescope, lanterns and a crescent
+  ---
+  duration_ms: 6.4014
+  ...
+# Subtest: clifftop library: book pediment, vaulted shelves, bridge through cloud banks
+ok 60 - clifftop library: book pediment, vaulted shelves, bridge through cloud banks
+  ---
+  duration_ms: 4.7528
+  ...
+# Subtest: atlas: stable overlay anchors, five shorelines, four voyages, selection and no SVG controls
+ok 61 - atlas: stable overlay anchors, five shorelines, four voyages, selection and no SVG controls
+  ---
+  duration_ms: 34.0564
+  ...
+# Subtest: animation stylesheet is scoped; both motion opt-outs are present
+ok 62 - animation stylesheet is scoped; both motion opt-outs are present
+  ---
+  duration_ms: 1.1661
+  ...
+# Subtest: word miniatures: catalogue names work in title case, unsupported keys are inert
+ok 63 - word miniatures: catalogue names work in title case, unsupported keys are inert
+  ---
+  duration_ms: 7.0228
+  ...
+1..63
+# tests 63
+# suites 0
+# pass 62
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 568.5205

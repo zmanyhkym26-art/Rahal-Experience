@@ -1,0 +1,366 @@
+id	ar	en	zh	pinyin
+0.0	مرحبًا	Hello	你好	ni3hao3
+0.1	صباح الخير	Good morning	早上好	zao3shang5hao3
+0.2	شكرًا	Thank you	谢谢	xie4xie5
+0.3	عفوًا	You're welcome	不客气	bu2ke4qi5
+0.4	آسف	Sorry	对不起	dui4bu5qi3
+0.5	إلى اللقاء	Goodbye	再见	zai4jian4
+1.0	كتاب	Book	书	shu1
+1.1	قلم رصاص	Pencil	铅笔	qian1bi3
+1.2	حقيبة مدرسية	Schoolbag	书包	shu1bao1
+1.3	معلّم	Teacher	老师	lao3shi1
+1.4	طالب	Student	学生	xue2sheng5
+1.5	مدرسة	School	学校	xue2xiao4
+2.0	أحمر	Red	红色	hong2se4
+2.1	أزرق	Blue	蓝色	lan2se4
+2.2	أصفر	Yellow	黄色	huang2se4
+2.3	أخضر	Green	绿色	lv4se4
+2.4	أبيض	White	白色	bai2se4
+2.5	أسود	Black	黑色	hei1se4
+3.0	قط	Cat	猫	mao1
+3.1	كلب	Dog	狗	gou3
+3.2	أسد	Lion	狮子	shi1zi5
+3.3	طائر	Bird	鸟	niao3
+3.4	سمكة	Fish	鱼	yu2
+3.5	باندا	Panda	熊猫	xiong2mao1
+4.0	أبي	Dad	爸爸	ba4ba5
+4.1	أمي	Mom	妈妈	ma1ma5
+4.2	أخي الأكبر	Older brother	哥哥	ge1ge5
+4.3	أختي الكبرى	Older sister	姐姐	jie3jie5
+4.4	أخي الأصغر	Younger brother	弟弟	di4di5
+4.5	أختي الصغرى	Younger sister	妹妹	mei4mei5
+5.0	ماء	Water	水	shui3
+5.1	تفاحة	Apple	苹果	ping2guo3
+5.2	خبز	Bread	面包	mian4bao1
+5.3	حليب	Milk	牛奶	niu2nai3
+5.4	أرز مطبوخ	Rice	米饭	mi3fan4
+5.5	موز	Banana	香蕉	xiang1jiao1
+6.0	واحد	One	一	yi1
+6.1	اثنان	Two	二	er4
+6.2	ثلاثة	Three	三	san1
+6.3	أربعة	Four	四	si4
+6.4	خمسة	Five	五	wu3
+6.5	ستة	Six	六	liu4
+6.6	سبعة	Seven	七	qi1
+6.7	ثمانية	Eight	八	ba1
+6.8	تسعة	Nine	九	jiu3
+6.9	عشرة	Ten	十	shi2
+7.0	كيف حالك؟	How are you?	你好吗？	ni3hao3ma5
+7.1	أنا بخير	I'm fine.	我很好。	wo3hen3hao3
+7.2	ما اسمك؟	What's your name?	你叫什么名字？	ni3jiao4shen2me5ming2zi5
+7.3	أنا من اليمن	I'm from Yemen.	我来自也门。	wo3lai2zi4ye3men2
+7.4	أحب القراءة	I love reading.	我喜欢看书。	wo3xi3huan5kan4shu1
+7.5	أريد أن أشرب ماءً	I want to drink water.	我想喝水。	wo3xiang3he1shui3
+8.0	الشمس	Sun	太阳	tai4yang2
+8.1	مطر	Rain	雨	yu3
+8.2	ثلج	Snow	雪	xue3
+8.3	رياح	Wind	风	feng1
+8.4	حارّ	Hot	热	re4
+8.5	بارد	Cold	冷	leng3
+9.0	حافلة	Bus	公共汽车	gong1gong4qi4che1
+9.1	سيارة	Car	汽车	qi4che1
+9.2	درّاجة	Bicycle	自行车	zi4xing2che1
+9.3	قطار	Train	火车	huo3che1
+9.4	طائرة	Airplane	飞机	fei1ji1
+9.5	سفينة	Ship	船	chuan2
+10.0	ألعب كرة القدم	I play football.	我踢足球。	wo3ti1zu2qiu2
+10.1	أرسم	I draw.	我画画。	wo3hua4hua4
+10.2	أسبح	I swim.	我游泳。	wo3you2yong3
+10.3	أركض	I run.	我跑步。	wo3pao3bu4
+10.4	أغنّي	I sing.	我唱歌。	wo3chang4ge1
+10.5	أقرأ كتابًا	I read a book.	我看书。	wo3kan4shu1
+11.0	أستيقظ	I wake up.	我醒来。	wo3xing3lai2
+11.1	أنظّف أسناني	I brush my teeth.	我刷牙。	wo3shua1ya2
+11.2	أتناول الفطور	I eat breakfast.	我吃早饭。	wo3chi1zao3fan4
+11.3	أذهب للمدرسة	I go to school.	我去上学。	wo3qu4shang4xue2
+11.4	أعود إلى البيت	I go home.	我回家。	wo3hui2jia1
+11.5	أنام	I sleep.	我睡觉。	wo3shui4jiao4
+12.0	أنا	I	我	wo3
+12.1	أنت	You	你	ni3
+12.2	هو	He	他	ta1
+12.3	هي	She	她	ta1
+12.4	اسم	Name	名字	ming2zi5
+12.5	صديق	Friend	朋友	peng2you5
+13.0	أحد عشر	Eleven	十一	shi2yi1
+13.1	اثنا عشر	Twelve	十二	shi2er4
+13.2	ثلاثة عشر	Thirteen	十三	shi2san1
+13.3	عشرون	Twenty	二十	er4shi2
+13.4	سنة	Year	年	nian2
+13.5	عيد ميلاد	Birthday	生日	sheng1ri4
+14.0	جدّي لأبي	Grandpa on my dad's side	爷爷	ye2ye5
+14.1	جدّتي لأبي	Grandma on my dad's side	奶奶	nai3nai5
+14.2	عمّي الأصغر من أبي	Dad's younger brother	叔叔	shu1shu5
+14.3	خالتي	My mother's sister	姨妈	yi2ma1
+14.4	طفل	Child	孩子	hai2zi5
+14.5	عائلة	Family	家庭	jia1ting2
+15.0	بيت	Home	家	jia1
+15.1	غرفة	Room	房间	fang2jian1
+15.2	مطبخ	Kitchen	厨房	chu2fang2
+15.3	غرفة نوم	Bedroom	卧室	wo4shi4
+15.4	حمّام	Bathroom	卫生间	wei4sheng1jian1
+15.5	غرفة جلوس	Living room	客厅	ke4ting1
+16.0	سرير	Bed	床	chuang2
+16.1	طاولة	Table	桌子	zhuo1zi5
+16.2	كرسي	Chair	椅子	yi3zi5
+16.3	باب	Door	门	men2
+16.4	نافذة	Window	窗户	chuang1hu5
+16.5	مصباح	Lamp	灯	deng1
+17.0	فوق	On top of	上面	shang4mian4
+17.1	تحت	Under	下面	xia4mian4
+17.2	داخل	Inside	里面	li3mian4
+17.3	خارج	Outside	外面	wai4mian4
+17.4	بجانب	Beside	旁边	pang2bian1
+17.5	خلف	Behind	后面	hou4mian4
+18.0	دفتر	Notebook	本子	ben3zi5
+18.1	مسطرة	Ruler	尺子	chi3zi5
+18.2	ممحاة	Eraser	橡皮	xiang4pi2
+18.3	سبّورة	Blackboard	黑板	hei1ban3
+18.4	قلم حبر جاف	Ballpoint pen	圆珠笔	yuan2zhu1bi3
+18.5	زميل صف	Classmate	同学	tong2xue2
+19.0	افتح	Open	打开	da3kai1
+19.1	أغلق	Close	关上	guan1shang4
+19.2	استمع	Listen	听	ting1
+19.3	اكتب	Write	写	xie3
+19.4	اقرأ	Read	读	du2
+19.5	أجِب	Answer	回答	hui2da2
+20.0	قميص	Shirt	衬衫	chen4shan1
+20.1	حذاء	Shoe	鞋	xie2
+20.2	قبّعة	Hat	帽子	mao4zi5
+20.3	سروال	Pants	裤子	ku4zi5
+20.4	جوارب	Socks	袜子	wa4zi5
+20.5	معطف	Coat	外套	wai4tao4
+21.0	سعيد	Happy	开心	kai1xin1
+21.1	حزين	Sad	难过	nan2guo4
+21.2	متعب	Tired	累	lei4
+21.3	جائع	Hungry	饿	e4
+21.4	عطشان	Thirsty	渴	ke3
+21.5	خائف	Scared	害怕	hai4pa4
+22.0	رأس	Head	头	tou2
+22.1	يد	Hand	手	shou3
+22.2	عين	Eye	眼睛	yan3jing5
+22.3	أذن	Ear	耳朵	er3duo5
+22.4	أنف	Nose	鼻子	bi2zi5
+22.5	فم	Mouth	嘴	zui3
+23.0	كبير	Big	大	da4
+23.1	صغير	Small	小	xiao3
+23.2	طويل القامة	Tall	高	gao1
+23.3	قصير القامة	Short in height	矮	ai3
+23.4	سريع	Fast	快	kuai4
+23.5	بطيء	Slow	慢	man4
+24.0	مدينة	City	城市	cheng2shi4
+24.1	شارع	Street	街道	jie1dao4
+24.2	حديقة عامة	Park	公园	gong1yuan2
+24.3	مكتبة عامة	Library	图书馆	tu2shu1guan3
+24.4	متجر	Shop	商店	shang1dian4
+24.5	مسجد	Mosque	清真寺	qing1zhen1si4
+25.0	يسار	Left	左边	zuo3bian5
+25.1	يمين	Right	右边	you4bian5
+25.2	مباشرة للأمام	Straight ahead	一直往前	yi4zhi2wang3qian2
+25.3	انعطف	Turn	拐	guai3
+25.4	تقاطع	Intersection	路口	lu4kou3
+25.5	الطريق	Road	路	lu4
+26.0	محطّة حافلات	Bus stop	公交车站	gong1jiao1che1zhan4
+26.1	تذكرة	Ticket	票	piao4
+26.2	سائق	Driver	司机	si1ji1
+26.3	راكب	Passenger	乘客	cheng2ke4
+26.4	اصعد للمركبة	Get on	上车	shang4che1
+26.5	انزل من المركبة	Get off	下车	xia4che1
+27.0	سوق	Market	市场	shi4chang3
+27.1	خضار	Vegetables	蔬菜	shu1cai4
+27.2	طماطم	Tomato	西红柿	xi1hong2shi4
+27.3	بطاطس	Potato	土豆	tu3dou4
+27.4	جزر	Carrot	胡萝卜	hu2luo2bo5
+27.5	بصل	Onion	洋葱	yang2cong1
+28.0	برتقالة	Orange	橙子	cheng2zi5
+28.1	عنب	Grapes	葡萄	pu2tao5
+28.2	بطيخ	Watermelon	西瓜	xi1gua1
+28.3	مانجو	Mango	芒果	mang2guo3
+28.4	ليمون	Lemon	柠檬	ning2meng2
+28.5	فراولة	Strawberry	草莓	cao3mei2
+29.0	رفّ كتب	Bookshelf	书架	shu1jia4
+29.1	قاموس	Dictionary	词典	ci2dian3
+29.2	بطاقة	Card	卡片	ka3pian4
+29.3	أستعير	Borrow	借	jie4
+29.4	هادئ	Quiet	安静	an1jing4
+29.5	صفحة	Page	页	ye4
+30.0	مطعم	Restaurant	餐厅	can1ting1
+30.1	قائمة طعام	Menu	菜单	cai4dan1
+30.2	حساء	Soup	汤	tang1
+30.3	معكرونة صينية	Noodles	面条	mian4tiao2
+30.4	لحم دجاج	Chicken meat	鸡肉	ji1rou4
+30.5	لحم بقر	Beef	牛肉	niu2rou4
+31.0	شاي	Tea	茶	cha2
+31.1	عصير	Juice	果汁	guo3zhi1
+31.2	كوب	Cup	杯子	bei1zi5
+31.3	زجاجة	Bottle	瓶子	ping2zi5
+31.4	سكّر	Sugar	糖	tang2
+31.5	ثلج للمشروب	Ice	冰	bing1
+32.0	يساعد	Help	帮助	bang1zhu4
+32.1	يحمل باليد	Carry by hand	提	ti2
+32.2	صندوق	Box	箱子	xiang1zi5
+32.3	ثقيل	Heavy	重	zhong4
+32.4	خفيف الوزن	Light in weight	轻	qing1
+32.5	من فضلك	Please	请	qing3
+33.0	طبيب	Doctor	医生	yi1sheng1
+33.1	مستشفى	Hospital	医院	yi1yuan4
+33.2	حمّى	Fever	发烧	fa1shao1
+33.3	سعال	Cough	咳嗽	ke2sou5
+33.4	صداع	Headache	头疼	tou2teng2
+33.5	يستريح	Rest	休息	xiu1xi5
+34.0	يبحث عن	Look for	找	zhao3
+34.1	يعثر على	Find	找到	zhao3dao4
+34.2	يفقد	Lose	丢失	diu1shi1
+34.3	مفتاح	Key	钥匙	yao4shi5
+34.4	هاتف محمول	Mobile phone	手机	shou3ji1
+34.5	محفظة	Wallet	钱包	qian2bao1
+35.0	شجرة	Tree	树	shu4
+35.1	زهرة	Flower	花	hua1
+35.2	عشب	Grass	草	cao3
+35.3	بحيرة	Lake	湖	hu2
+35.4	جسر	Bridge	桥	qiao2
+35.5	مقعد طويل	Bench	长椅	chang2yi3
+36.0	أمس	Yesterday	昨天	zuo2tian1
+36.1	اليوم	Today	今天	jin1tian1
+36.2	غدًا	Tomorrow	明天	ming2tian1
+36.3	الآن	Now	现在	xian4zai4
+36.4	صباح	Morning	早上	zao3shang5
+36.5	مساء	Evening	晚上	wan3shang5
+37.0	ساعة زمنية	Hour	小时	xiao3shi2
+37.1	دقيقة	Minute	分钟	fen1zhong1
+37.2	نصف	Half	半	ban4
+37.3	الظهر	Noon	中午	zhong1wu3
+37.4	مبكّر	Early	早	zao3
+37.5	متأخّر	Late	晚	wan3
+38.0	الاثنين	Monday	星期一	xing1qi1yi1
+38.1	الثلاثاء	Tuesday	星期二	xing1qi1er4
+38.2	الأربعاء	Wednesday	星期三	xing1qi1san1
+38.3	الخميس	Thursday	星期四	xing1qi1si4
+38.4	الجمعة	Friday	星期五	xing1qi1wu3
+38.5	السبت	Saturday	星期六	xing1qi1liu4
+38.6	الأحد	Sunday	星期天	xing1qi1tian1
+39.0	دائمًا	Always	总是	zong3shi4
+39.1	غالبًا	Often	经常	jing1chang2
+39.2	أحيانًا	Sometimes	有时候	you3shi2hou5
+39.3	أبدًا مع النفي	Never	从不	cong2bu4
+39.4	كل يوم	Every day	每天	mei3tian1
+39.5	كل أسبوع	Every week	每周	mei3zhou1
+40.0	ذهبتُ	I went	我去了	wo3qu4le5
+40.1	رأيتُ	I saw	我看见了	wo3kan4jian4le5
+40.2	أكلتُ	I ate	我吃了	wo3chi1le5
+40.3	اشتريتُ	I bought	我买了	wo3mai3le5
+40.4	لعبتُ	I played	我玩了	wo3wan2le5
+40.5	كتبتُ	I wrote	我写了	wo3xie3le5
+41.0	يخطّط	Plan	计划	ji4hua4
+41.1	يسافر	Travel	旅行	lv3xing2
+41.2	يزور شخصًا	Visit someone	看望	kan4wang4
+41.3	ينتظر	Wait	等	deng3
+41.4	ينطلق	Set out	出发	chu1fa1
+41.5	يصل	Arrive	到达	dao4da2
+42.0	أكبر حجمًا	Bigger	更大	geng4da4
+42.1	أصغر حجمًا	Smaller	更小	geng4xiao3
+42.2	أسرع	Faster	更快	geng4kuai4
+42.3	أبطأ	Slower	更慢	geng4man4
+42.4	أطول قامة	Taller	更高	geng4gao1
+42.5	أقصر قامة	Shorter in height	更矮	geng4ai3
+43.0	حفلة	Party	聚会	ju4hui4
+43.1	يدعو	Invite	邀请	yao1qing3
+43.2	ينضم	Join	参加	can1jia1
+43.3	معًا	Together	一起	yi4qi3
+43.4	مشغول	Busy	忙	mang2
+43.5	لديه وقت	Have time	有空	you3kong4
+44.0	جبل	Mountain	山	shan1
+44.1	بحر	Sea	海	hai3
+44.2	نهر	River	河	he2
+44.3	غابة	Forest	森林	sen1lin2
+44.4	جزيرة	Island	岛	dao3
+44.5	سماء	Sky	天空	tian1kong1
+45.0	أولًا	First	首先	shou3xian1
+45.1	ثم	Then	然后	ran2hou4
+45.2	أخيرًا	Finally	最后	zui4hou4
+45.3	يغسل	Wash	洗	xi3
+45.4	يقطّع	Cut	切	qie1
+45.5	يخلط	Mix	搅拌	jiao3ban4
+46.0	يتصل هاتفيًا	Make a phone call	打电话	da3dian4hua4
+46.1	رسالة قصيرة	Text message	短信	duan3xin4
+46.2	يرسل	Send	发	fa1
+46.3	يستلم	Receive	收到	shou1dao4
+46.4	صورة فوتوغرافية	Photo	照片	zhao4pian4
+46.5	رقم	Number	号码	hao4ma3
+47.0	يستطيع بعد تعلّم	Know how to	会	hui4
+47.1	يتعلّم	Learn	学习	xue2xi2
+47.2	يتدرّب	Practice	练习	lian4xi2
+47.3	يحاول	Try	尝试	chang2shi4
+47.4	ينجح	Succeed	成功	cheng2gong1
+47.5	يتذكّر	Remember	记得	ji4de5
+48.0	لأنّ	Because	因为	yin1wei4
+48.1	لذلك	So	所以	suo3yi3
+48.2	لماذا	Why	为什么	wei4shen2me5
+48.3	سبب	Reason	原因	yuan2yin1
+48.4	مهم	Important	重要	zhong4yao4
+48.5	مفيد	Useful	有用	you3yong4
+49.0	يفضّل	Prefer	更喜欢	geng4xi3huan5
+49.1	يختار	Choose	选择	xuan3ze2
+49.2	ممتع	Interesting	有趣	you3qu4
+49.3	مملّ	Boring	无聊	wu2liao2
+49.4	سهل	Easy	容易	rong2yi4
+49.5	صعب	Difficult	难	nan2
+50.0	أعتقد	I think	我觉得	wo3jue2de5
+50.1	أوافق	I agree	我同意	wo3tong2yi4
+50.2	لا أوافق	I disagree	我不同意	wo3bu4tong2yi4
+50.3	فكرة	Idea	主意	zhu3yi5
+50.4	صحيح	Correct	对	dui4
+50.5	خطأ	Wrong	错	cuo4
+51.0	إذا	If	如果	ru2guo3
+51.1	ربما	Maybe	也许	ye3xu3
+51.2	بالتأكيد	Definitely	一定	yi2ding4
+51.3	يبقى	Stay	待	dai1
+51.4	تمطر	It rains	下雨	xia4yu3
+51.5	مظلّة	Umbrella	雨伞	yu3san3
+52.0	مشكلة	Problem	问题	wen4ti2
+52.1	حلّ	Solution	解决办法	jie3jue2ban4fa3
+52.2	مكسور	Broken	坏了	huai4le5
+52.3	يصلح	Repair	修理	xiu1li3
+52.4	يفحص	Check	检查	jian3cha2
+52.5	مرّة أخرى	Again	再一次	zai4yi2ci4
+53.0	فريق	Team	队伍	dui4wu3
+53.1	مباراة	Match	比赛	bi3sai4
+53.2	يفوز	Win	赢	ying2
+53.3	يخسر	Lose a game	输	shu1
+53.4	يتعاون	Work together	合作	he2zuo4
+53.5	يشجّع	Encourage	鼓励	gu3li4
+54.0	بيئة	Environment	环境	huan2jing4
+54.1	نظيف	Clean	干净	gan1jing4
+54.2	متّسخ	Dirty	脏	zang1
+54.3	نفايات	Trash	垃圾	la1ji1
+54.4	يحمي	Protect	保护	bao3hu4
+54.5	يوفّر الموارد	Conserve	节约	jie2yue1
+55.0	حاسوب	Computer	电脑	dian4nao3
+55.1	إنترنت	Internet	互联网	hu4lian2wang3
+55.2	موقع إلكتروني	Website	网站	wang3zhan4
+55.3	درس	Lesson	课	ke4
+55.4	لغة	Language	语言	yu3yan2
+55.5	قاموس	Dictionary	词典	ci2dian3
+56.0	رسالة ورقية	Letter	信	xin4
+56.1	يكتب رسالة إلى	Write a letter to	写信给	xie3xin4gei3
+56.2	يشتاق إلى	Miss someone	想念	xiang3nian4
+56.3	قريبًا	Soon	很快	hen3kuai4
+56.4	يأمل	Hope	希望	xi1wang4
+56.5	أخبار	News	消息	xiao1xi5
+57.0	قصة	Story	故事	gu4shi5
+57.1	فجأة	Suddenly	突然	tu1ran2
+57.2	في البداية	At first	一开始	yi4kai1shi3
+57.3	بعد ذلك	After that	后来	hou4lai2
+57.4	في النهاية	In the end	最终	zui4zhong1
+57.5	يكتشف	Discover	发现	fa1xian4
+58.0	اليمن	Yemen	也门	ye3men2
+58.1	الصين	China	中国	zhong1guo2
+58.2	عاصمة	Capital city	首都	shou3du1
+58.3	تاريخ	History	历史	li4shi3
+58.4	ثقافة	Culture	文化	wen2hua4
+58.5	قديم	Ancient	古老	gu3lao3
+59.0	حُلم	Dream	梦想	meng4xiang3
+59.1	مستقبل	Future	未来	wei4lai2
+59.2	مهندس	Engineer	工程师	gong1cheng2shi1
+59.3	طيّار	Pilot	飞行员	fei1xing2yuan2
+59.4	عالِم	Scientist	科学家	ke1xue2jia1
+59.5	يصبح	Become	成为	cheng2wei2

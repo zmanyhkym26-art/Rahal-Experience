@@ -1,0 +1,31 @@
+RAHAL EXPERIENCE V3.1 — REVIEW PACKAGE
+=======================================
+1) Open in a modern browser (no install, no server, no internet):
+   models/experience-v3.1/index.html
+
+   Character studio (approved star + optional fox/foal):
+   models/experience-v3.1/studio.html
+
+2) Read:
+   models/experience-v3.1/README.md
+   models/experience-v3.1/TEST_REPORT.md        (evidence & reviewer incident)
+   models/experience-v3.1/STATUS.md             (complete / prototype / deferred)
+   models/experience-v3.1/COMPARISON.md         (V3.0 -> V3.1)
+   models/experience-v3.1/CONTENT_REVIEW.md     (dictionary audit + human review list)
+
+3) Evidence:
+   models/experience-v3.1/screenshots/  (33 PNG)
+   models/experience-v3.1/evidence/     (RED -> GREEN logs, layout metrics)
+
+4) Tests (optional; Chrome/Edge + Python websockets for browser tests):
+   cd models/experience-v3.1
+   node --test tests/*.test.cjs tests/*.test.mjs    # 87/87
+   python tests/browser.py                          # 42/42 behavior
+   python tests/study31.py                          # 86 study/fault checks
+   python tests/layout.py                           # 72 responsive grids
+
+Free Beta: local and free only. No pricing, subscriptions, payments,
+external services, accounts or real child data. English & Chinese content.
+All previous versions (published original, V2, V2.1, V3.0, three models)
+remain byte-identical (416/416 SHA-256, tests/preservation-before.json).
+V3.0 backups import automatically; nothing is overwritten on import.

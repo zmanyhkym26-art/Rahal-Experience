@@ -1,0 +1,57 @@
+$ node tests/content31.test.cjs
+TAP version 13
+# Subtest: 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+ok 1 - 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+  ---
+  duration_ms: 7.993
+  ...
+# Subtest: 365 independent numeric readings: initials, finals, mark position and neutral tones
+ok 2 - 365 independent numeric readings: initials, finals, mark position and neutral tones
+  ---
+  duration_ms: 8.7555
+  ...
+# Subtest: 730 word IDs: choice and writing answers against the separate table
+ok 3 - 730 word IDs: choice and writing answers against the separate table
+  ---
+  duration_ms: 47.537
+  ...
+# Subtest: 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+ok 4 - 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+  ---
+  duration_ms: 13.9511
+  ...
+# Subtest: 10 stories: 30 independent meanings with line references, 60 graded answers
+ok 5 - 10 stories: 30 independent meanings with line references, 60 graded answers
+  ---
+  duration_ms: 4.6045
+  ...
+# Subtest: time before the mountain trip, pencil and school size are unambiguous
+ok 6 - time before the mountain trip, pencil and school size are unambiguous
+  ---
+  duration_ms: 0.2545
+  ...
+# Subtest: where 哪里 has the same teaching reading across dialogues
+ok 7 - where 哪里 has the same teaching reading across dialogues
+  ---
+  duration_ms: 0.323
+  ...
+# Subtest: no full solution in writing placeholders or ordering instructions; polite order is unique
+ok 8 - no full solution in writing placeholders or ordering instructions; polite order is unique
+  ---
+  duration_ms: 1.2543
+  ...
+# Subtest: four distinct tones: native listening stimuli, not a spoken answer key
+ok 9 - four distinct tones: native listening stimuli, not a spoken answer key
+  ---
+  duration_ms: 1.4569
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 130.9151
+exit: 0

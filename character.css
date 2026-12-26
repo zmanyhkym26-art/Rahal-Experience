@@ -1,0 +1,63 @@
+/* Suhail's static drawing is the settled pose. All motion is additive. */
+svg.suhail {
+  display:block; width:100%; max-width:100%; height:auto; aspect-ratio:1;
+  overflow:hidden; flex-shrink:0; user-select:none; pointer-events:none;
+  --suhail-ease:cubic-bezier(.24,.74,.25,1);
+  --suhail-phase:0s;
+}
+.suhail[data-variant="fox"] { --suhail-phase:-1.11s }
+.suhail[data-variant="foal"] { --suhail-phase:-2.62s }
+.suhail [data-part="head"],
+.suhail [data-part^="hand-"] { transition:transform .34s var(--suhail-ease) }
+.suhail [data-part^="arm-"] > path { transition:d .34s var(--suhail-ease) }
+.suhail [data-part^="iris-"],
+.suhail [data-part^="brow-"],
+.suhail [data-part^="lid-"] { transition:transform .23s var(--suhail-ease) }
+.suhail [data-part^="wink-"] { transition:opacity .15s ease }
+.suhail [data-part="puppet"] {
+  transform-origin:200px 366px;
+  animation:suhail-breathe 3.7s ease-in-out var(--suhail-phase) infinite;
+}
+.suhail [data-part^="blink-"] { animation:suhail-blink 5.35s ease-in-out var(--suhail-phase) infinite }
+.suhail [data-part="streamer"], .suhail [data-part="tail"] {
+  transform-origin:150px 278px;
+  animation:suhail-breeze 3.8s ease-in-out var(--suhail-phase) infinite;
+}
+.suhail[data-mood="welcome"] [data-part="palm-r"] {
+  transform-origin:0 13px; animation:suhail-wave 3.5s ease-in-out var(--suhail-phase) infinite;
+}
+.suhail[data-mood="welcome"] [data-part="context"] > g,
+.suhail [data-part="mouth"] > *, .suhail [data-part="context"] > [data-part] {
+  animation:suhail-arrive .27s var(--suhail-ease) both;
+}
+.suhail[data-mood="explain"] [data-part="mouth"] { animation:suhail-talk 1.52s ease-in-out infinite }
+.suhail[data-mood="celebrate"] [data-part="puppet"] { animation:suhail-hop 1.84s ease-in-out infinite }
+.suhail [data-part^="bit-"] { animation:suhail-flutter 1.85s ease-in-out infinite }
+.suhail [data-part^="bit-"]:nth-child(even) { animation-delay:-.91s }
+.suhail [data-part^="bit-"]:nth-child(3n) { animation-delay:-.44s }
+.suhail [data-part="context"] > :is([data-part="heart"],[data-part="idea"],[data-part="thought"]) {
+  animation:suhail-float 2.6s ease-in-out infinite;
+}
+.suhail [data-part="context"] > [data-part="sound"] {
+  transform-origin:330px 170px; animation:suhail-hear 1.8s ease-in-out infinite;
+}
+.suhail [data-part="pencil"], .suhail[data-mood="write"] [data-part="palm-r"] {
+  animation:suhail-write 1.75s ease-in-out infinite;
+}
+@keyframes suhail-breathe { 0%,100% { transform:scale(1) } 50% { transform:translateY(-1.7px) scale(1.004,1.01) } }
+@keyframes suhail-blink { 0%,35%,39%,84%,88%,100% { transform:scaleY(1) } 37%,86% { transform:scaleY(.045) } }
+@keyframes suhail-breeze { 50% { transform:rotate(4deg) } }
+@keyframes suhail-wave { 0%,9%,41%,100% { transform:rotate(0) } 17%,33% { transform:rotate(-22deg) } 25% { transform:rotate(15deg) } }
+@keyframes suhail-arrive { from {opacity:.05} to {opacity:1} }
+@keyframes suhail-talk { 12%,52%,80% { transform:scale(1.06,.52) } 23%,66% { transform:scale(.95,1.16) } }
+@keyframes suhail-hop { 0%,40%,100% {transform:translateY(0)} 10% {transform:scale(1.02,.97)} 23% {transform:translateY(-10px)} 32% {transform:scale(1.012,.99)} }
+@keyframes suhail-flutter { 0%,100% {transform:translate(-3px,-4px)} 50% {transform:translate(6px,11px)} }
+@keyframes suhail-float { 50% {transform:translateY(-7px)} }
+@keyframes suhail-hear { 0%,100% {transform:scale(.84);opacity:.62} 50% {transform:scale(1.05);opacity:1} }
+@keyframes suhail-write { 15% {transform:translate(-3px,-3px)} 30% {transform:translate(-6px,2px)} 45% {transform:translate(-9px,-2px)} 60% {transform:translate(-11px,3px)} 79% {transform:translate(0,-5px)} }
+[data-motion="off"] .suhail, [data-motion="off"] .suhail *, .suhail[data-motion="off"] * {
+  animation:none !important; transition:none !important;
+}
+@media (prefers-reduced-motion:reduce) {
+  .suhail, .suhail * { animation:none !important; transition:none !important }
+}

@@ -1,0 +1,480 @@
+node --test tests/*.test.cjs tests/*.test.mjs
+Exit: 1
+TAP version 13
+# Subtest: actual age is independent of appearance, language level, achievements and attempts
+ok 1 - actual age is independent of appearance, language level, achievements and attempts
+  ---
+  duration_ms: 12.4285
+  ...
+# Subtest: unknown age fails closed; four default session lengths, no birth date
+ok 2 - unknown age fails closed; four default session lengths, no birth date
+  ---
+  duration_ms: 0.3585
+  ...
+# Subtest: an early review cannot certify retention or postpone the next due day
+ok 3 - an early review cannot certify retention or postpone the next due day
+  ---
+  duration_ms: 15.56
+  ...
+# Subtest: a due review moves forward exactly once, even with two fresh commits
+ok 4 - a due review moves forward exactly once, even with two fresh commits
+  ---
+  duration_ms: 1.6082
+  ...
+# Subtest: a supported success earns only practice, not mastery XP
+ok 5 - a supported success earns only practice, not mastery XP
+  ---
+  duration_ms: 1.331
+  ...
+# Subtest: only the first independent success pays XP and stars; an error pays nothing
+ok 6 - only the first independent success pays XP and stars; an error pays nothing
+  ---
+  duration_ms: 2.3509
+  ...
+# Subtest: event IDs are language-local, permanent, and idempotent across JSON restores
+ok 7 - event IDs are language-local, permanent, and idempotent across JSON restores
+  ---
+  duration_ms: 3.0419
+  ...
+# Subtest: games give capped practice only; exams and placement give nothing or affect scheduling
+ok 8 - games give capped practice only; exams and placement give nothing or affect scheduling
+  ---
+  duration_ms: 1.9076
+  ...
+# Subtest: summary separates recall, comprehension, application, completion and later recall
+ok 9 - summary separates recall, comprehension, application, completion and later recall
+  ---
+  duration_ms: 5.7895
+  ...
+# Subtest: due IDs are oldest first and spaced by 1/3/7/14/30 civil days from actual success
+ok 10 - due IDs are oldest first and spaced by 1/3/7/14/30 civil days from actual success
+  ---
+  duration_ms: 54.8908
+  ...
+# Subtest: a due miss or supported review restarts at one day without losing prior mastery
+ok 11 - a due miss or supported review restarts at one day without losing prior mastery
+  ---
+  duration_ms: 1.9142
+  ...
+# Subtest: clock rollback cannot grant credit, move a due date, or consume an event
+ok 12 - clock rollback cannot grant credit, move a due date, or consume an event
+  ---
+  duration_ms: 2.4211
+  ...
+# Subtest: today counts distinct successes, and streak gives yesterday grace but not missed days
+ok 13 - today counts distinct successes, and streak gives yesterday grace but not missed days
+  ---
+  duration_ms: 2.1678
+  ...
+# Subtest: review queue deduplicates due and unresolved work and removes recovered repeats
+ok 14 - review queue deduplicates due and unresolved work and removes recovered repeats
+  ---
+  duration_ms: 1.8279
+  ...
+# Subtest: skill rows count distinct items and best independent work, with errors and support per commit
+ok 15 - skill rows count distinct items and best independent work, with errors and support per commit
+  ---
+  duration_ms: 0.8317
+  ...
+# Subtest: difficulty moves gradually with recent independent work, not age, XP or repeats
+ok 16 - difficulty moves gradually with recent independent work, not age, XP or repeats
+  ---
+  duration_ms: 8.2112
+  ...
+# Subtest: invalid dates, malformed flags, empty IDs or unsupported labels cannot change a profile
+ok 17 - invalid dates, malformed flags, empty IDs or unsupported labels cannot change a profile
+  ---
+  duration_ms: 1.9075
+  ...
+# Subtest: opaque IDs remain distinct after serialization even when they match inherited names
+ok 18 - opaque IDs remain distinct after serialization even when they match inherited names
+  ---
+  duration_ms: 1.8181
+  ...
+# Subtest: fresh top-level value types survive recording and JSON round trips for the V3 storage validator
+ok 19 - fresh top-level value types survive recording and JSON round trips for the V3 storage validator
+  ---
+  duration_ms: 2.2002
+  ...
+# Subtest: an unrepresentable next due date never becomes an already overdue item
+ok 20 - an unrepresentable next due date never becomes an already overdue item
+  ---
+  duration_ms: 1.1505
+  ...
+# Subtest: golden wayfinder has a complete silhouette, expressive face and travel gear
+ok 21 - golden wayfinder has a complete silhouette, expressive face and travel gear
+  ---
+  duration_ms: 14.0284
+  ...
+# Subtest: fennec and Arabian foal have species-specific outlines as well as shared insignia
+ok 22 - fennec and Arabian foal have species-specific outlines as well as shared insignia
+  ---
+  duration_ms: 10.2319
+  ...
+# Subtest: all 33 performances have distinct gestures, meaningful props and independent SVG references
+ok 23 - all 33 performances have distinct gestures, meaningful props and independent SVG references
+  ---
+  duration_ms: 75.6577
+  ...
+# Subtest: unrecognized inputs render a safe default
+ok 24 - unrecognized inputs render a safe default
+  ---
+  duration_ms: 7.0405
+  ...
+# Subtest: studio is an offline Arabic comparison linked to the local application
+ok 25 - studio is an offline Arabic comparison linked to the local application
+  ---
+  duration_ms: 8.1686
+  ...
+# Subtest: 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+ok 26 - 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+  ---
+  duration_ms: 13.0237
+  ...
+# Subtest: 365 independent numeric readings: initials, finals, mark position and neutral tones
+ok 27 - 365 independent numeric readings: initials, finals, mark position and neutral tones
+  ---
+  duration_ms: 10.4764
+  ...
+# Subtest: 730 word IDs: choice and writing answers against the separate table
+ok 28 - 730 word IDs: choice and writing answers against the separate table
+  ---
+  duration_ms: 58.9417
+  ...
+# Subtest: 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+ok 29 - 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+  ---
+  duration_ms: 15.2121
+  ...
+# Subtest: 10 stories: 30 independent meanings with line references, 60 graded answers
+ok 30 - 10 stories: 30 independent meanings with line references, 60 graded answers
+  ---
+  duration_ms: 5.3988
+  ...
+# Subtest: time before the mountain trip, pencil and school size are unambiguous
+not ok 31 - time before the mountain trip, pencil and school size are unambiguous
+  ---
+  duration_ms: 8.0336
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\content31.test.cjs:125:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /had never climbed/. Input:
+    
+    'I have visited the sea twice, but I have never climbed a mountain.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'I have visited the sea twice, but I have never climbed a mountain.'
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\content31.test.cjs:127:10)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: where 哪里 has the same teaching reading across dialogues
+not ok 32 - where 哪里 has the same teaching reading across dialogues
+  ---
+  duration_ms: 0.2995
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\content31.test.cjs:135:1'
+  failureType: 'testCodeFailure'
+  error: '词典在哪里？ cídiǎn zài nǎli'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\content31.test.cjs:138:35)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: no full solution in writing placeholders or ordering instructions; polite order is unique
+not ok 33 - no full solution in writing placeholders or ordering instructions; polite order is unique
+  ---
+  duration_ms: 0.4618
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\content31.test.cjs:141:1'
+  failureType: 'testCodeFailure'
+  error: 'zh-write-pinyin'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\content31.test.cjs:143:52)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: four distinct tones: native listening stimuli, not a spoken answer key
+not ok 34 - four distinct tones: native listening stimuli, not a spoken answer key
+  ---
+  duration_ms: 4.1121
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\content31.test.cjs:154:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+        'tq1',
+        1,
+    +   '妈，mā，第一声',
+    -   '妈',
+        'mā'
+      ]
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 'tq1'
+    1: 1
+    2: '妈'
+    3: 'mā'
+  actual:
+    0: 'tq1'
+    1: 1
+    2: '妈，mā，第一声'
+    3: 'mā'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\content31.test.cjs:160:12)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: five stages, 60 lessons in both languages, word keys reversible across stages
+ok 35 - five stages, 60 lessons in both languages, word keys reversible across stages
+  ---
+  duration_ms: 57.6027
+  ...
+# Subtest: more demanding prompts as performance improves; no age input
+ok 36 - more demanding prompts as performance improves; no age input
+  ---
+  duration_ms: 2.4127
+  ...
+# Subtest: stable id correct at shuffled positions, both multi-step dialogues and marked pinyin
+ok 37 - stable id correct at shuffled positions, both multi-step dialogues and marked pinyin
+  ---
+  duration_ms: 3.0618
+  ...
+# Subtest: no writing solution leaked by localized prompt, no accidental punctuation rejection
+ok 38 - no writing solution leaked by localized prompt, no accidental punctuation rejection
+  ---
+  duration_ms: 0.9311
+  ...
+# Subtest: reject an invalid checkpoint before inserting an unfinished result
+ok 39 - reject an invalid checkpoint before inserting an unfinished result
+  ---
+  duration_ms: 15.4316
+  ...
+# Subtest: reject impossible placement stage, invalid exam score, unknown path and unchecked history values
+ok 40 - reject impossible placement stage, invalid exam score, unknown path and unchecked history values
+  ---
+  duration_ms: 5.1053
+  ...
+# Subtest: a day rollback cannot issue a lesson completion even with valid answers
+ok 41 - a day rollback cannot issue a lesson completion even with valid answers
+  ---
+  duration_ms: 2.1519
+  ...
+# Subtest: recommendation resolves to the missed item, not an unrelated first question
+ok 42 - recommendation resolves to the missed item, not an unrelated first question
+  ---
+  duration_ms: 4.8118
+  ...
+# Subtest: the five controls are on the illustrated island landing points
+ok 43 - the five controls are on the illustrated island landing points
+  ---
+  duration_ms: 1.7726
+  ...
+# Subtest: cards actually call the vocabulary illustrator
+ok 44 - cards actually call the vocabulary illustrator
+  ---
+  duration_ms: 3.6608
+  ...
+# Subtest: only local subject engines, no outbound calls, commercial menus or links
+ok 45 - only local subject engines, no outbound calls, commercial menus or links
+  ---
+  duration_ms: 24.9894
+  ...
+# { accepted: false, stored: 0, usable: true }
+# mutations 127 false accepts 0 []
+# Subtest: missing progress.en.recent is rejected before committing any bytes
+ok 46 - missing progress.en.recent is rejected before committing any bytes
+  ---
+  duration_ms: 25.1496
+  ...
+# Subtest: valid running import survives re-open and can be answered, summarized and saved
+ok 47 - valid running import survives re-open and can be answered, summarized and saved
+  ---
+  duration_ms: 19.378
+  ...
+# Subtest: critical fields, types, relationships, IDs, schedule, session, and rewards are guarded atomically
+ok 48 - critical fields, types, relationships, IDs, schedule, session, and rewards are guarded atomically
+  ---
+  duration_ms: 146.9912
+  ...
+# Subtest: existing progress cannot be replaced; invalid local bytes and failed write leave stored data intact
+ok 49 - existing progress cannot be replaced; invalid local bytes and failed write leave stored data intact
+  ---
+  duration_ms: 4.4826
+  ...
+# Subtest: only a bounded unambiguous payload can enter a new profile; no stale write, no quota leakage
+ok 50 - only a bounded unambiguous payload can enter a new profile; no stale write, no quota leakage
+  ---
+  duration_ms: 9.8447
+  ...
+# Subtest: V3.0 migration: preserve counters and draft but do not let a later easy win hide writing
+ok 51 - V3.0 migration: preserve counters and draft but do not let a later easy win hide writing
+  ---
+  duration_ms: 16.0027
+  ...
+# Subtest: station never a full lesson, replay and double submit rejected
+ok 52 - station never a full lesson, replay and double submit rejected
+  ---
+  duration_ms: 9.5569
+  ...
+# Subtest: hint/transcript locked; resume seed, draft and independent attempts across languages, themes and devices
+ok 53 - hint/transcript locked; resume seed, draft and independent attempts across languages, themes and devices
+  ---
+  duration_ms: 12.038
+  ...
+# Subtest: placement does not record mastery, language levels independent, no retry inflation
+ok 54 - placement does not record mastery, language levels independent, no retry inflation
+  ---
+  duration_ms: 1.165
+  ...
+# Subtest: feedback recovery is not independent; constrained reward and correct celebration
+ok 55 - feedback recovery is not independent; constrained reward and correct celebration
+  ---
+  duration_ms: 1.471
+  ...
+# Subtest: no replacement of an unfinished attempt, wrong-language content refused
+ok 56 - no replacement of an unfinished attempt, wrong-language content refused
+  ---
+  duration_ms: 0.481
+  ...
+# Subtest: failed level-3 word remains a writing task after successful recognition; level cannot drop and XP cannot double
+ok 57 - failed level-3 word remains a writing task after successful recognition; level cannot drop and XP cannot double
+  ---
+  duration_ms: 60.5648
+  ...
+# Subtest: same ID: due date, lapse, proof and retention stay with their own evidence across a leap day and two months
+ok 58 - same ID: due date, lapse, proof and retention stay with their own evidence across a leap day and two months
+  ---
+  duration_ms: 3.4523
+  ...
+# Subtest: two independent days needed; hints, retry and same-day repetition are not separate evidence
+ok 59 - two independent days needed; hints, retry and same-day repetition are not separate evidence
+  ---
+  duration_ms: 2.1926
+  ...
+# Subtest: failure to read never overwrites the last good session
+ok 60 - failure to read never overwrites the last good session
+  ---
+  duration_ms: 4.2942
+  ...
+# Subtest: malformed or future state stays untouched: 
+ok 61 - malformed or future state stays untouched: 
+  ---
+  duration_ms: 1.7425
+  ...
+# Subtest: malformed or future state stays untouched: {
+ok 62 - malformed or future state stays untouched: {
+  ---
+  duration_ms: 0.6948
+  ...
+# Subtest: malformed or future state stays untouched: null
+ok 63 - malformed or future state stays untouched: null
+  ---
+  duration_ms: 0.6053
+  ...
+# Subtest: malformed or future state stays untouched: []
+ok 64 - malformed or future state stays untouched: []
+  ---
+  duration_ms: 0.2315
+  ...
+# Subtest: malformed or future state stays untouched: {"schema":4}
+ok 65 - malformed or future state stays untouched: {"schema":4}
+  ---
+  duration_ms: 0.1615
+  ...
+# Subtest: out of date tab cannot replace newer data
+ok 66 - out of date tab cannot replace newer data
+  ---
+  duration_ms: 1.5164
+  ...
+# Subtest: quota errors lock writes, still permit in-memory practice
+ok 67 - quota errors lock writes, still permit in-memory practice
+  ---
+  duration_ms: 0.379
+  ...
+# Subtest: a portable checkpoint restores the exact question, transcript state, seed and draft into an empty destination only
+ok 68 - a portable checkpoint restores the exact question, transcript state, seed and draft into an empty destination only
+  ---
+  duration_ms: 1.1275
+  ...
+# Subtest: a classic script can paint the harbor twice without shared paint servers
+ok 69 - a classic script can paint the harbor twice without shared paint servers
+  ---
+  duration_ms: 22.323
+  ...
+# Subtest: oasis: terraced date gardens descend to a spring
+ok 70 - oasis: terraced date gardens descend to a spring
+  ---
+  duration_ms: 3.0785
+  ...
+# Subtest: souk: fluted awnings, spice pyramids and strings of pennants
+ok 71 - souk: fluted awnings, spice pyramids and strings of pennants
+  ---
+  duration_ms: 4.5682
+  ...
+# Subtest: dark sky: an observatory, a telescope, lanterns and a crescent
+ok 72 - dark sky: an observatory, a telescope, lanterns and a crescent
+  ---
+  duration_ms: 3.2228
+  ...
+# Subtest: clifftop library: book pediment, vaulted shelves, bridge through cloud banks
+ok 73 - clifftop library: book pediment, vaulted shelves, bridge through cloud banks
+  ---
+  duration_ms: 5.4072
+  ...
+# Subtest: atlas: stable overlay anchors, five shorelines, four voyages, selection and no SVG controls
+ok 74 - atlas: stable overlay anchors, five shorelines, four voyages, selection and no SVG controls
+  ---
+  duration_ms: 41.5125
+  ...
+# Subtest: animation stylesheet is scoped; both motion opt-outs are present
+ok 75 - animation stylesheet is scoped; both motion opt-outs are present
+  ---
+  duration_ms: 2.2733
+  ...
+# Subtest: word miniatures: catalogue names work in title case, unsupported keys are inert
+ok 76 - word miniatures: catalogue names work in title case, unsupported keys are inert
+  ---
+  duration_ms: 6.9318
+  ...
+1..76
+# tests 76
+# suites 0
+# pass 72
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 618.6484

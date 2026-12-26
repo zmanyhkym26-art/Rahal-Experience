@@ -1,0 +1,3 @@
+TMPDIR='<home>/Documents/Codex/2026-12-16/hermes-agent/data/cache/scratch' PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 python tests/profiles31.py
+Exit: 0
+PASS independent learner profiles, cross-language drafts and preferences

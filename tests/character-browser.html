@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suhail | offline SVG checks</title>
+<link rel="stylesheet" href="../character.css">
+<style>
+  body {background:#0a403b;color:white;font:16px/1.5 sans-serif}
+  pre {white-space:pre-wrap}
+  #sheet {display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+  #probe {width:48px}
+</style>
+<h1>Suhail | offline SVG checks</h1>
+<pre id="result" role="status">Running…</pre>
+<div id="probe"></div>
+<section id="sheet" data-motion="off"></section>
+<script src="../character.js"></script>
+<script>
+  // Open this file directly. Rerun with reduced motion for the OS-level check.
+  const variants = ['star','fox','foal'];
+  const moods = 'welcome think listen explain encourage celebrate read write explore surprise gentle'.split(' ');
+  const result = document.querySelector('#result');
+  const sheet = document.querySelector('#sheet');
+  const probe = document.querySelector('#probe');
+  const checks = [], failures = [];
+  function check(ok, message) { checks.push(message); if (!ok) failures.push(message); }
+  function report() {
+    result.dataset.passed = String(!failures.length);
+    result.textContent = `${checks.length - failures.length}/${checks.length} passed, ${failures.length} failed\n${failures.join('\n')}`;
+    console.log(result.textContent);
+  }
+  const pick = (svg, name) => svg.querySelector(`[data-part="${name}"]`);
+  const animations = el => el.getAnimations({subtree:true});
+  try {
+    sheet.innerHTML = moods.flatMap(m => variants.map(v => Suhail.render(m,v))).join('');
+    check(sheet.children.length === 33, 'all performances on sheet');
+    for (const svg of sheet.children) {
+      const {variant, mood} = svg.dataset;
+      const {x,y,width,height} = svg.getBBox();
+      check(x >= 0 && y >= 0 && x+width <= 400 && y+height <= 400, `${variant} ${mood} in viewBox`);
+      check(!animations(svg).length, `${variant} ${mood} motion off`);
+    }
+    probe.innerHTML = Suhail.render('welcome','fox');
+    const node = probe.firstElementChild;
+    const head = pick(node,'head');
+    const blink = pick(node,'blink-r');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    check(reduced ? !animations(node).length : animations(blink).length && animations(node).length >= 4, 'motion preference and blink');
+    check(node.getBoundingClientRect().width === 48 && node.getBoundingClientRect().height === 48, '48px square');
+    check(typeof Suhail.set === 'function', 'Suhail.set available');
+    if (typeof Suhail.set === 'function') {
+      Suhail.set(node, 'think');
+      check(reduced ? !animations(node).length : animations(node).some(a => a instanceof CSSTransition), 'transition or reduced motion');
+      probe.dataset.motion = 'off';
+      for (const variant of variants) {
+        const rig = sheet.querySelector(`[data-variant="${variant}"]`);
+        const eyes = pick(rig,'eye-l');
+        const originalIds = [...rig.querySelectorAll('[id]')].map(el=>el.id).join(' ');
+        const canonical = svg => svg.outerHTML.replaceAll(svg.dataset.rig, 'REF');
+        for (const mood of [...moods.slice(1), 'welcome']) {
+          const target = [...sheet.children].find(el => el.dataset.variant === variant && el.dataset.mood === mood && el !== rig);
+          const template = document.createElement('template');
+          if (!target) template.innerHTML = Suhail.render(mood, variant);
+          Suhail.set(rig, mood);
+          check(canonical(rig) === canonical(target || template.content.firstElementChild), `${variant} ${mood} set matches render`);
+          check(rig.isConnected && eyes === pick(rig,'eye-l') && originalIds === [...rig.querySelectorAll('[id]')].map(el=>el.id).join(' '), `${variant} ${mood} stable nodes`);
+          check(!animations(rig).length, `${variant} ${mood} reduced transitions`);
+        }
+      }
+      Suhail.set(node, 'read');
+      check(probe.firstElementChild === node && head === pick(node,'head') && pick(node,'book') && !animations(node).length, 'in-place change and motion toggle');
+      Suhail.set(node, '__proto__');
+      check(node.dataset.mood === 'welcome' && !pick(node,'book'), 'fallback clears prop');
+    }
+  } catch (error) {check(false, String(error));}
+  report();
+</script>
+</html>

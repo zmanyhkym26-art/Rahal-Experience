@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f4e8">
+  <title>استوديو سُهيل | رحّال</title>
+  <link rel="stylesheet" href="character.css">
+  <style>
+    @font-face{font-family:Rahal;src:url('assets/Regular.woff') format('woff');font-weight:400;font-display:swap}
+    @font-face{font-family:Rahal;src:url('assets/Bold.woff') format('woff');font-weight:700;font-display:swap}
+    *{box-sizing:border-box}
+    :root{color-scheme:light;--ink:#103f39;--fine:#49685d;--paper:#f8f4e8;--teal:#07685d;--gold:#fbd78e}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Rahal,Tahoma,sans-serif}
+    button,a{font:inherit;font-weight:700;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+    button{border:0;background:none;padding:0}
+    button:focus-visible,a:focus-visible{outline:3px solid #cd671c;outline-offset:4px}
+    .icon{display:block;width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    .frame{width:min(1220px,94%);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:clamp(14px,2.6vh,32px)}
+    .back,#motion{display:inline-flex;align-items:center;gap:9px;min-height:44px;text-decoration:none;font-size:15px}
+    .back{color:var(--teal)}.back .icon{width:21px;height:21px}
+    #motion{border:1px solid #bccbc0;background:#fffdf4;border-radius:100px;padding:5px 16px}
+    #motion:disabled{cursor:default;color:var(--fine)}
+    .mast{display:flex;align-items:center;gap:14px;margin-bottom:clamp(14px,2vh,22px)}
+    .emblem{width:clamp(46px,5vw,64px);flex:none}
+    h1,h2,p{margin:0}
+    h1{font-size:clamp(28px,2.9vw,42px);line-height:1.22}
+    .mast p{color:var(--fine);font-size:clamp(15px,1.35vw,18px);margin-top:4px}
+    .sky,dialog{background:radial-gradient(ellipse at 50% 95%,#228075 0%,#0b574f 46%,#073833 90%);color:#fffae9}
+    .sky{position:relative;isolation:isolate;border-radius:clamp(19px,2vw,30px);overflow:hidden;box-shadow:0 14px 27px -21px #002e28bf}
+    .atlas{width:100%;height:100%;position:absolute;z-index:-1;inset:0;pointer-events:none}
+    .quote{padding:clamp(14px,2.1vh,26px) 12px 0;color:#fff4ca;display:flex;align-items:center;justify-content:center;gap:14px;line-height:1.45;font-size:clamp(17px,1.6vw,23px);font-weight:700;text-align:center}
+    .quote:before,.quote:after{content:'';width:min(9vw,85px);height:1px;background:linear-gradient(90deg,transparent,#f3c675);flex:none}
+    .quote:before{transform:rotate(180deg)}
+    #cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:5px 2% clamp(16px,2.8vh,28px)}
+    .portrait{position:relative;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:zoom-in;border-radius:18px}
+    .portrait:focus-visible{outline-color:var(--gold);outline-offset:-3px}
+    .portrait .art{position:relative;display:block;width:min(100%,max(270px,42vh),388px);isolation:isolate}
+    .art:before,.art:after{content:'';position:absolute;inset:12% 10% 8%;border-radius:50%;border:1px solid #bce0c726;z-index:-1}
+    .art:after{inset:8% 6% 4%;border:1px dashed #efd49540}
+    .portrait .title{display:flex;align-items:center;justify-content:center;gap:9px;font-size:clamp(16px,1.55vw,23px)}
+    .portrait .status{font-size:clamp(12px,1.15vw,16px);color:var(--gold)}
+    .letter{font:700 .86em/1 Georgia,serif;color:var(--gold);border:1px solid #eecb7f87;border-radius:50%;display:inline-grid;place-items:center;width:1.78em;height:1.78em}
+    .lens{display:grid;place-items:center;position:absolute;inset-inline-end:5%;bottom:9%;width:32px;height:32px;border-radius:50%;border:1px solid #c6ebc264;color:#ebffe5;background:#09453ed6;font-size:14px}
+    .controls{margin:clamp(20px,3vh,32px) 0 34px}
+    .control-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
+    h2{font-size:clamp(20px,1.7vw,25px)}
+    .hint{font-size:15px;color:var(--fine);display:flex;gap:6px;align-items:center}
+    .hint .icon{width:18px}
+    #moods{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:8px}
+    #moods button{display:flex;align-items:center;justify-content:center;gap:6px;flex-direction:column;min-height:78px;font-size:clamp(14px,1.22vw,18px);border:1px solid #d6dacc;border-radius:16px;background:#fffcf4;box-shadow:0 2px 0 #e7e5d7;padding:7px 3px}
+    #moods .icon{color:var(--teal);width:25px;height:25px}
+    #moods [aria-pressed="true"]{background:#095e53;border-color:#095e53;color:white;box-shadow:0 3px 0 #073e37}
+    #moods [aria-pressed="true"] .icon{color:var(--gold)}
+    dialog{width:min(94vw,78dvh,720px);max-width:96vw;max-height:96dvh;border:1px solid #719784;padding:12px 12px 20px;border-radius:26px;text-align:center}
+    dialog::backdrop{background:#04221fed}
+    dialog button{width:44px;height:44px;display:grid;place-items:center;border:1px solid #d7dbbb88;border-radius:50%;margin-inline-start:auto}
+    dialog button:focus-visible{outline-color:var(--gold)}
+    dialog h2{color:#fff4ce;line-height:1.45;margin:4px auto}
+    @media(hover:hover){.portrait:hover .lens,.portrait:hover .letter{background:var(--gold);color:#103f39} .back:hover{text-decoration:underline}#moods button:hover,#motion:not(:disabled):hover{border-color:#278675}}
+    @media(max-width:930px){
+      #moods{grid-template-columns:repeat(6,minmax(0,1fr))}
+      #moods button{min-height:58px;flex-direction:row;border-radius:13px}
+      #moods .icon{width:21px;height:21px}
+      .lens{width:27px;height:27px;font-size:12px}
+    }
+    @media(max-width:660px){
+      .mast{gap:10px}.mast p{font-size:14px;line-height:1.65}
+      .back,#motion{font-size:14px;gap:6px} #motion{padding-inline:12px}
+      .quote{gap:8px}.quote:before,.quote:after{width:6vw}
+      #cast{padding:13px 3px 18px}.portrait{gap:8px}.portrait .title{font-size:clamp(12px,3.6vw,17px);flex-direction:column;gap:6px;line-height:1.6}
+      .letter{font-size:13px}.lens{display:none}.hint{font-size:12px;max-width:52%;line-height:1.45}
+      .control-head{align-items:center;margin-bottom:10px}.controls{margin-top:22px}
+      #moods{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 6px}
+      #moods button{min-height:53px;font-size:15px;gap:6px}
+      .frame{width:94%}
+    }
+    @media(max-width:360px){.emblem{width:38px}.mast{gap:7px}.mast p{font-size:13px}#moods button{font-size:14px;gap:4px}.hint .icon{display:none}}
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <a class="back" href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>العودة إلى رحّال</a>
+      <button type="button" id="motion"></button>
+    </header>
+    <main>
+      <div class="mast">
+        <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="31" fill="#0b5047"/><circle cx="32" cy="32" r="23" stroke="#e5c478" stroke-width="1.4" fill="none"/>
+          <path d="M32 3 38 26 55 32 38 38 32 61 26 38 9 32 26 26Z" fill="#ffe69f" transform="rotate(17 32 32)"/>
+          <path d="M32 3 38 26 32 32 55 32 38 38 32 32 32 61 26 38 32 32 9 32 26 26 32 32Z" fill="#eb9d46" transform="rotate(17 32 32)"/>
+          <circle cx="32" cy="32" r="4" fill="#0b5047"/>
+        </svg>
+        <div><h1>استوديو سُهيل</h1><p>اختر تعبيرًا لترى كيف يؤدّيه كلّ رفيق. يمكنك تغيير رفيقك من إعدادات رحّال.</p></div>
+      </div>
+      <section class="sky" aria-label="مقارنة رفاق الرحلة">
+        <svg class="atlas" viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <pattern id="sky-points" width="357" height="212" patternUnits="userSpaceOnUse" fill="#f1deb2">
+              <circle cx="29" cy="32" r="2.3"/><circle cx="65" cy="176" r="1.1"/><circle cx="297" cy="106" r="2.2"/>
+              <circle cx="261" cy="51" r="1.6"/><circle cx="108" cy="85" r="1.5"/><circle cx="185" cy="196" r="2"/>
+              <path d="M321 192l2 7 6 2-6 2-2 7-2-7-6-2 6-2Z"/>
+            </pattern>
+          </defs>
+          <path fill="url(#sky-points)" opacity=".54" d="M0 0H1200V480H0Z"/>
+          <g fill="none" stroke="#ffdf8d" opacity=".25" stroke-width="1.3">
+            <path d="M-40 148Q126 -32 348 84M1233 115Q1036 8 857 81M411 172V347M789 172V347" stroke-dasharray="3 8"/>
+            <path d="M32 87 99 62 144 73 193 39M1000 56 1053 82 1119 49 1162 66"/>
+          </g>
+          <g fill="#f8ce83"><circle cx="99" cy="62" r="3"/><circle cx="144" cy="73" r="3"/><circle cx="1053" cy="82" r="3"/><circle cx="1119" cy="49" r="3"/></g>
+          <path d="M0 317Q149 381 272 365T537 372Q719 398 890 351T1200 316V480H0Z" fill="#15574e"/>
+          <path d="M0 358Q167 323 334 374T677 377Q770 357 892 384Q1046 407 1200 349V480H0Z" fill="#0b463f"/>
+          <path d="M0 405Q143 379 271 407T563 400Q728 375 859 397T1200 403V480H0Z" fill="#073932"/>
+        </svg>
+        <p class="quote" aria-live="polite" aria-atomic="true"><span id="line"></span></p>
+        <div id="cast"></div>
+      </section>
+      <section class="controls" aria-labelledby="expressions">
+        <div class="control-head"><h2 id="expressions">تعبيرات سُهيل</h2><span class="hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg>اضغط على الشخصية لتكبيرها</span></div>
+        <div id="moods" role="group" aria-labelledby="expressions"></div>
+      </section>
+      <noscript>فعّل جافاسكريبت في المتصفّح لعرض الشخصيات.</noscript>
+    </main>
+  </div>
+  <dialog aria-labelledby="detail-title">
+    <button type="button" aria-label="إغلاق التكبير" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div id="detail"></div><h2 id="detail-title"></h2>
+  </dialog>
+  <script src="character.js"></script>
+  <script>
+    (() => {
+      const $ = selector => document.querySelector(selector);
+      const icon = d => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+      const alternatives = [['star','A','النجم الذهبي','الرفيق المعتمد'],['fox','B','الفَنَك الصحراوي','رفيق اختياري'],['foal','C','المُهر العربي','رفيق اختياري']];
+      const states = [
+        ['welcome','ترحيب','أهلًا بك يا رفيق الرحلة!','M6 11 4 7q0-3 2-2l4 6-3-7q0-2 2-2l4 8-2-6q1-3 3-1l4 10 1-4q2-2 3 1l-1 6Q19 23 12 22q-4 0-6-4l-4-5q0-3 2-2l4 4M18 3l2 2M2 18l2 3'],
+        ['think','تفكير','همم… ما الذي نعرفه حتى الآن؟','M5 15a5 5 0 0 1 1-9 6 6 0 0 1 11 0 5 5 0 0 1-1 10H8M7 19h.1M4 22h.1M10 8q1-3 4-1t-2 4M12 13h.1'],
+        ['listen','إنصات','خذ وقتك، أنا أسمعك.','M4 12V9a7 7 0 0 1 14 0c0 6-6 6-6 10a4 4 0 0 1-8 0M8 10q0-4 3-4a3 3 0 0 1 2 5q-4 2-4 5M20 5q3 4 0 8'],
+        ['explain','شرح','دعنا نجرّب مثالًا معًا.','M8 16q0-2-2-4a7 7 0 1 1 12 0q-2 2-2 4ZM9 19h6M11 22h2M10 9l2 2 2-2M12 11v5'],
+        ['encourage','تشجيع','اقتربت! جرّب مرّة أخرى.','M12 21C-7 8 6-2 12 6c6-8 19 2 0 15ZM7 11l3 3 6-6'],
+        ['celebrate','احتفال','أحسنت! لنحتفل بما تعلّمت.','M3 21l5-14 9 9-14 5ZM6 13l5 5M13 7l2-5M17 10l5-2M18 5l2-2M19 14l3 1'],
+        ['read','قراءة','أيّ كلمة لفتت انتباهك؟','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M6 9l2 .5M16 9.5l2-.5'],
+        ['write','كتابة','لنكتبها بخطّنا.','M3 21l1-6L16 3q2-2 5 1 1 2-1 4L9 19l-6 2ZM14 5l5 5M4 15l5 4M13 21h8'],
+        ['explore','استكشاف','إلى أين تقودنا الخريطة؟','M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20ZM17 7l-3 7-7 3 3-7 7-3ZM10 10l4 4'],
+        ['surprise','دهشة','يا للدهشة! كيف عرفت ذلك؟','M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20ZM8 9h.1M16 9h.1M12 12a2 3 0 1 1 0 6 2 3 0 1 1 0-6Z'],
+        ['gentle','طمأنة','لا بأس، نأخذها خطوة خطوة.','M3 18q3-3 7-2 10 3 11-12Q7 2 5 13M4 20l12-11M10 14l1-5M13 12l4 1']
+      ];
+      let mood = 'welcome';
+      const zoom = $('dialog');
+      for (const [variant, letter, title, status] of alternatives) {
+        const portrait = document.createElement('button');
+        portrait.className = 'portrait';
+        portrait.type = 'button';
+        portrait.setAttribute('aria-haspopup','dialog');
+        portrait.setAttribute('aria-label',`تكبير ${title}، ${status}`);
+        portrait.innerHTML = `<span class="art">${Suhail.render(mood, variant)}<span class="lens">${$('.hint').firstElementChild.outerHTML}</span></span><span class="title"><bdi class="letter">${letter}</bdi>${title}</span><span class="status">${status}</span>`;
+        portrait.addEventListener('click', () => {
+          $('#detail').innerHTML = Suhail.render(mood, variant);
+          $('#detail-title').textContent = title + ' · ' + status + ' · ' + states.find(s => s[0] === mood)[1];
+          zoom.showModal();
+        });
+        $('#cast').append(portrait);
+      }
+      zoom.querySelector('button').addEventListener('click', () => zoom.close());
+      zoom.addEventListener('close', () => $('#detail').replaceChildren());
+      const change = key => {
+        mood = key;
+        $('#line').textContent = states.find(s => s[0] === mood)[2];
+        for (const b of $('#moods').children) b.setAttribute('aria-pressed',String(b.dataset.state === mood));
+        for (const svg of document.querySelectorAll('#cast .suhail')) Suhail.set(svg,mood);
+      };
+      for (const [key, label, , drawing] of states) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.dataset.state = key;
+        button.innerHTML = icon(drawing) + label;
+        button.addEventListener('click', () => change(key));
+        $('#moods').append(button);
+      }
+      change(mood);
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      const motion = $('#motion');
+      let paused = false;
+      function syncMotion() {
+        const off = paused || reduced.matches;
+        document.body.dataset.motion = off ? 'off' : 'on';
+        motion.disabled = reduced.matches;
+        motion.innerHTML = icon(off ? 'M6 3v18l14-9Z' : 'M8 5v14M16 5v14') +
+          (reduced.matches ? 'حركة مخفّفة' : off ? 'تشغيل الحركة' : 'إيقاف الحركة');
+      }
+      motion.addEventListener('click', () => {paused = !paused; syncMotion();});
+      reduced.addEventListener('change', syncMotion);
+      syncMotion();
+    })();
+  </script>
+</body>
+</html>

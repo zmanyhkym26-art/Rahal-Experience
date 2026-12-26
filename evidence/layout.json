@@ -1,0 +1,10238 @@
+{
+ "touch": "passed",
+ "keyboard": "passed",
+ "metrics": {
+  "renders": 1152,
+  "p50_ms": 22.2,
+  "p95_ms": 187.2,
+  "max_ms": 332.1,
+  "pilot": "headless browser, JS render and forced layout, no network or paint timing",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+ },
+ "rows": [
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 61
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 83.3
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.7
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 116.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.3
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 195.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 65.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.3
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.3
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.3
+    }
+   ],
+   "ms": 896.2999999970198,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 108.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.6
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.5
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.8
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 203.8
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.8
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.7
+    }
+   ],
+   "ms": 795,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.7
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 78.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.4
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 189.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.7
+    }
+   ],
+   "ms": 590.1000000089407,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.3
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 103.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.9
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.1
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.1
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.5
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 199.5
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.4
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 2.3
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.3
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.6
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.2
+    }
+   ],
+   "ms": 639.5,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.8
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66.4
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.8
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.1
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.6
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 184.8
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 55.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.2
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.1
+    }
+   ],
+   "ms": 599.4000000059605,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.7
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.2
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 180.3
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 52.3
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.5
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.3
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.6
+    }
+   ],
+   "ms": 507.09999999403954,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.8
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57.5
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.3
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.2
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 205.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.1
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.3
+    }
+   ],
+   "ms": 684.5,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 70.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.4
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.4
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.8
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 207.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 69
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.5
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.8
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.6
+    }
+   ],
+   "ms": 641.2999999970198,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 64.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 75.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.2
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.4
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.2
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 204.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 52.4
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.3
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.9
+    }
+   ],
+   "ms": 599.5,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.7
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 69.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.8
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.8
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.7
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.8
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 276.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.1
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.5
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.3
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.4
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.5
+    }
+   ],
+   "ms": 643.8999999910593,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 58.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.4
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.8
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27.7
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 188.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 52.8
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.5
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 2.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    }
+   ],
+   "ms": 521.7999999970198,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.7
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 163.3
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.5
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 2.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.6
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.5
+    }
+   ],
+   "ms": 491.30000001192093,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 87
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 58.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 91.4
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.1
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.8
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 210.3
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 49.4
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 49
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.7
+    }
+   ],
+   "ms": 779.6000000089407,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 75.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 55.4
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 69.4
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.1
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.8
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.2
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 289.1
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 61.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 49.3
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.1
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.1
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.5
+    }
+   ],
+   "ms": 798.8000000119209,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.7
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.8
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.3
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.7
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 194.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 52.2
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.6
+    }
+   ],
+   "ms": 517.9000000059605,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 101.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.4
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.8
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 197.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 115.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.7
+    }
+   ],
+   "ms": 677.2000000029802,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.5
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.1
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.7
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.2
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 2.7
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 180.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.8
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.4
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.8
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.9
+    }
+   ],
+   "ms": 530.5999999940395,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60.8
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.9
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.6
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.7
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.2
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.3
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.7
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 186
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.1
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.2
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.2
+    }
+   ],
+   "ms": 521.3999999910593,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "kid",
+   "age": "kid",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 79.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 122.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 61.6
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.9
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 212.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.1
+    }
+   ],
+   "ms": 877.7999999970198,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 64
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 72.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 103.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 70.6
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 61.9
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.9
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.6
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.7
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 199.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 71.6
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.3
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.5
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.6
+    }
+   ],
+   "ms": 828.2999999970198,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 64.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.3
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 201.5
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57.8
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.6
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.1
+    }
+   ],
+   "ms": 634.2000000029802,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 51.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 65.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.8
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.9
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.3
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.9
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.4
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 193.3
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.1
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.4
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.9
+    }
+   ],
+   "ms": 610.1000000089407,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.1
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.7
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 189.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.6
+    }
+   ],
+   "ms": 569.0999999940395,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 139.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.8
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 205.7
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.3
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.3
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.8
+    }
+   ],
+   "ms": 696.9000000059605,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 61.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 49.5
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.7
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.1
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 213.1
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 49.6
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.8
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.3
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    }
+   ],
+   "ms": 652.9000000059605,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 111.6
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.3
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 44.1
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 202.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 131.1
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.1
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.7
+    }
+   ],
+   "ms": 754.9000000059605,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60.9
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.4
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.5
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.1
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.3
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.7
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 177.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 52.2
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.9
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.5
+    }
+   ],
+   "ms": 528.8000000119209,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.1
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.1
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.7
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 184.8
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.3
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.6
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    }
+   ],
+   "ms": 543.7000000029802,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 121.8
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.8
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.8
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.4
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 199.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57.1
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 2.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    }
+   ],
+   "ms": 617.7999999970198,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.3
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27.4
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.9
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 251.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 71.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.7
+    }
+   ],
+   "ms": 608.1000000089407,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 73.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 67.8
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.7
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 75.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.9
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.7
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 206.1
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 48.4
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.4
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.8
+    }
+   ],
+   "ms": 729.1000000089407,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 72.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 67.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.5
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.9
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.7
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 205.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.2
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.1
+    }
+   ],
+   "ms": 739.2000000029802,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 92.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 44.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.1
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 134.8
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 128.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.3
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.6
+    }
+   ],
+   "ms": 610.2000000029802,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66.5
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.9
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.1
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.1
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.7
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 195.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 55.5
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.3
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.6
+    }
+   ],
+   "ms": 567.6000000089407,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.3
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62.9
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.3
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 187.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.6
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.8
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.1
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.9
+    }
+   ],
+   "ms": 523.2999999970198,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 110.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.7
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 204
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.8
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.9
+    }
+   ],
+   "ms": 621,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "junior",
+   "age": "junior",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 105.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 67.5
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 89.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.6
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.4
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.7
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 217
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.1
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.3
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.1
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9
+    }
+   ],
+   "ms": 863.3999999910593,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 89.3
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 69.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.7
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.6
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 290
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 72.4
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.3
+    }
+   ],
+   "ms": 829.5,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.3
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.5
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.1
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.7
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 198.8
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57.3
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.8
+    }
+   ],
+   "ms": 615.7999999970198,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 55.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.7
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.1
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.9
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.2
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 197.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.3
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.8
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.7
+    }
+   ],
+   "ms": 639.2999999970198,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 76.1
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 73.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.8
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.1
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.3
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 196.7
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 58.2
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.8
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.8
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.3
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.8
+    }
+   ],
+   "ms": 660.9000000059605,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.9
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.1
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.2
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 201.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 61
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27.5
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.6
+    }
+   ],
+   "ms": 635.7999999970198,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 79
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 70.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.5
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.4
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.2
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.3
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 215
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.2
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.2
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.3
+    }
+   ],
+   "ms": 742.5999999940395,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 55.6
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 73.3
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.7
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 31.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.3
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.7
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 208.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.4
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.6
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.1
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.4
+    }
+   ],
+   "ms": 648.1000000089407,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 45.6
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.1
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.6
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.9
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 205.7
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.3
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.4
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.4
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.9
+    }
+   ],
+   "ms": 581.9000000059605,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 48.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 69.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.8
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.3
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 177.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 89.5
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 29.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.1
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.6
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.6
+    }
+   ],
+   "ms": 666.2999999970198,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 45.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.9
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.2
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 34.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.3
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.8
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 206.7
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.6
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.3
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.2
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.6
+    }
+   ],
+   "ms": 596.0999999940395,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 44.1
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.6
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.8
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 206.7
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.5
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.9
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5
+    }
+   ],
+   "ms": 575,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 170
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 79
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.8
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.4
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.2
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 190.3
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.3
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.3
+    }
+   ],
+   "ms": 741.0999999940395,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.5
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 142.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 61.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.9
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 195.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.6
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.3
+    }
+   ],
+   "ms": 658.3000000119209,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 64.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 44.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 51.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 193
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.5
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.3
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.5
+    }
+   ],
+   "ms": 594.8999999910593,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.4
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.1
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.7
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.1
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 227.7
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 52.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.3
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.7
+    }
+   ],
+   "ms": 572.0999999940395,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.3
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.7
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.4
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27.1
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 200.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.5
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.8
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.9
+    }
+   ],
+   "ms": 541.4000000059605,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.8
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.9
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.9
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 1.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 186.1
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.2
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    }
+   ],
+   "ms": 524.0999999940395,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "teen",
+   "age": "teen",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 86.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 75.5
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.4
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.1
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.7
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 27.7
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.8
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 218.8
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60.3
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.9
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.1
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.5
+    }
+   ],
+   "ms": 770.4000000059605,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 50.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 65.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.1
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 288.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62.4
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.5
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.3
+    }
+   ],
+   "ms": 683.6000000089407,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 48.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 65.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.1
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 199.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.8
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.4
+    }
+   ],
+   "ms": 601.1000000089407,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 69.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 44.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.9
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.8
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.4
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 155.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.2
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.4
+    }
+   ],
+   "ms": 578.8000000119209,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60.1
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.7
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.2
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.2
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.7
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 250.5
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 64
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 25
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.5
+    }
+   ],
+   "ms": 646.5,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.1
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 66.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 24.1
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.3
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.4
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 218.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.1
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.8
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.2
+    }
+   ],
+   "ms": 609,
+   "errors": [],
+   "lang": "ar",
+   "dir": "rtl",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.4
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.1
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 51.3
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.3
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 206.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 49.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.1
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.6
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.9
+    }
+   ],
+   "ms": 592.2000000029802,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 48.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60.9
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 74.5
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.2
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 10.9
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.7
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 205.1
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.6
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.8
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.2
+    }
+   ],
+   "ms": 645,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.4
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.2
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.5
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 332.1
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 60.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.1
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.3
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.5
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.8
+    }
+   ],
+   "ms": 700,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 32.3
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.7
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 195.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.6
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.1
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.1
+    }
+   ],
+   "ms": 565.2000000029802,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 41.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 59.5
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.1
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 9.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.4
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 11.6
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 185.7
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.1
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.7
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.1
+    }
+   ],
+   "ms": 515.7999999970198,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 44.3
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 104.6
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.6
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.8
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 19.1
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 200.5
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 55.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.9
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.1
+    }
+   ],
+   "ms": 630.7000000029802,
+   "errors": [],
+   "lang": "en",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    960,
+    1440
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 54.2
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 128
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 35.9
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 28.8
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 22.8
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.1
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.4
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.9
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.9
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 178.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.9
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.4
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.2
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.2
+    }
+   ],
+   "ms": 633.7000000029802,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    360,
+    800
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.7
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 63.2
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.7
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.2
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.5
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.7
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 36.4
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 26.5
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.6
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 212.2
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 57.1
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.5
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.2
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.3
+    }
+   ],
+   "ms": 617.7999999970198,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    844,
+    390
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 58.7
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 37.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.8
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.7
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 30.6
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.9
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 4.5
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 178.4
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 78.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 39.9
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.8
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.5
+    }
+   ],
+   "ms": 580.7999999970198,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    820,
+    1180
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 49.9
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 67.3
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.2
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.7
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 16.3
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.7
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.1
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 206.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 56.7
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 21.8
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 6.2
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 13.1
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.3
+    }
+   ],
+   "ms": 602.5,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    1180,
+    820
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 40.1
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 43.9
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 38.3
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.9
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.4
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 33.5
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 20.8
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.7
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.1
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 188.9
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 53.3
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.7
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.1
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.7
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 12.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 7.2
+    }
+   ],
+   "ms": 522.9000000059605,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "tests": [
+    {
+     "view": "home",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 47.8
+    },
+    {
+     "view": "map",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 68.9
+    },
+    {
+     "view": "tools",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 46.6
+    },
+    {
+     "view": "dictionary",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 51.4
+    },
+    {
+     "view": "progress",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 17.6
+    },
+    {
+     "view": "settings",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 42.3
+    },
+    {
+     "view": "learn",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 18.6
+    },
+    {
+     "view": "results",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 15.5
+    },
+    {
+     "view": "writing",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.8
+    },
+    {
+     "view": "stories",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 215.6
+    },
+    {
+     "view": "reader",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 62.8
+    },
+    {
+     "view": "pronounce",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 23.6
+    },
+    {
+     "view": "tones",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 5.5
+    },
+    {
+     "view": "family",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 3.6
+    },
+    {
+     "view": "cards",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 14.9
+    },
+    {
+     "view": "stages",
+     "overflow": 0,
+     "short": [],
+     "inaccessible": [],
+     "issue": false,
+     "renderAndLayoutMs": 8.9
+    }
+   ],
+   "ms": 657.5,
+   "errors": [],
+   "lang": "zh",
+   "dir": "ltr",
+   "look": "adult",
+   "age": "adult",
+   "size": [
+    960,
+    1440
+   ]
+  }
+ ]
+}

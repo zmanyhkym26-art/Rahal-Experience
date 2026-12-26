@@ -1,0 +1,101 @@
+{
+  "courseSHA256": "d7076dea4bee263a4334ded22f0f6bb2744c3f72cc77b12dc11895a2f94eb74b",
+  "sourceFiles": [
+    {
+      "ref": 1,
+      "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+      "sha256": "88c6ce86e77ebb8c53bafd25c1ecf0be8b4977e14cbc70c98a69abcd9a669f60",
+      "bytes": 3994199
+    },
+    {
+      "ref": 2,
+      "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "bytes": 3618488
+    },
+    {
+      "ref": 3,
+      "url": "https://download.freedict.org/dictionaries/eng-ara/0.6.3/freedict-eng-ara-0.6.3.src.tar.xz",
+      "sha256": "86b4bd6dce817dfe134d9cfa15a9c85631543f95bfdb5eaf57006839adf30a78",
+      "bytes": 883268
+    },
+    {
+      "ref": 4,
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/omw-1.4.zip",
+      "sha256": "3b941e664852f3297b6040236626065796a2aaf7d7f9eec8779a3beaa1096c2d",
+      "bytes": 26634772
+    },
+    {
+      "ref": 5,
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/wordnet.zip",
+      "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "bytes": 10775600
+    },
+    {
+      "ref": 6,
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+      "sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+      "bytes": 8518517
+    }
+  ],
+  "rows": 517,
+  "wordRows": 365,
+  "pinyinWordRows": {
+    "entry": 320,
+    "entry-sandhi": 4,
+    "parts": 39,
+    "variant": 2
+  },
+  "pinyinAllRows": {
+    "entry": 320,
+    "entry-sandhi": 4,
+    "parts": 190,
+    "variant": 2,
+    "review-shang": 1
+  },
+  "meaningWordRows": {
+    "ccGloss": 299,
+    "fdArabic": 185,
+    "wnEN_AR": 140,
+    "wnEN_ZH": 213,
+    "wnAR_ZH": 111,
+    "wnThree": 103,
+    "enArabicAny": 210,
+    "enZhAny": 304,
+    "enZhAnchorsOnly": 61
+  },
+  "cmuTokensFound": 1495,
+  "enTokens": 1497,
+  "cmuMissing": [
+    [
+      "w1.2",
+      "schoolbag"
+    ],
+    [
+      "s0.0",
+      "schoolbag"
+    ]
+  ],
+  "distinctHanInCatalogue": 644,
+  "kSimplifiedVariantNonSelf": [],
+  "sourceChanges": [
+    "w7.5",
+    "w29.0",
+    "w53.0",
+    "w56.1",
+    "s3.1",
+    "s7.0",
+    "s9.3",
+    "T29"
+  ],
+  "questionTextChanges": [
+    "en-match",
+    "en-order",
+    "en-write",
+    "zh-listen",
+    "zh-match",
+    "zh-order",
+    "zh-write-pinyin",
+    "zh-write-char"
+  ]
+}

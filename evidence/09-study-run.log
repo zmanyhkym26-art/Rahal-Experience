@@ -1,0 +1,89 @@
+TMPDIR='<home>/Documents/Codex/2026-12-16/hermes-agent/data/cache/scratch' PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 python tests/study31.py
+Exit: 0
+PASS teen seven-day schedule
+PASS daily plan launches recall
+PASS 12 labeled domains
+PASS recurring problem has intervention
+PASS retries do not create evidence
+PASS same mode after assisted repair
+PASS follow-up uses new context
+PASS unseen context presented without the word
+PASS one answer not proof of understanding
+PASS localized listener feedback
+PASS listener-assisted retry no mastery
+PASS numeric pinyin accepted in spelling
+PASS restore after lab
+PASS en ar recognition
+PASS en ar recall
+PASS en ar listening
+PASS en ar speaking
+PASS en ar writing
+PASS en ar spelling
+PASS en ar reading
+PASS en ar grammar
+PASS en ar comprehension
+PASS en ar application
+PASS en ar transfer
+PASS en ar retention
+PASS en en recognition
+PASS en en recall
+PASS en en listening
+PASS en en speaking
+PASS en en writing
+PASS en en spelling
+PASS en en reading
+PASS en en grammar
+PASS en en comprehension
+PASS en en application
+PASS en en transfer
+PASS en en retention
+PASS en zh recognition
+PASS en zh recall
+PASS en zh listening
+PASS en zh speaking
+PASS en zh writing
+PASS en zh spelling
+PASS en zh reading
+PASS en zh grammar
+PASS en zh comprehension
+PASS en zh application
+PASS en zh transfer
+PASS en zh retention
+PASS zh ar recognition
+PASS zh ar recall
+PASS zh ar listening
+PASS zh ar speaking
+PASS zh ar writing
+PASS zh ar spelling
+PASS zh ar reading
+PASS zh ar grammar
+PASS zh ar comprehension
+PASS zh ar application
+PASS zh ar transfer
+PASS zh ar retention
+PASS zh en recognition
+PASS zh en recall
+PASS zh en listening
+PASS zh en speaking
+PASS zh en writing
+PASS zh en spelling
+PASS zh en reading
+PASS zh en grammar
+PASS zh en comprehension
+PASS zh en application
+PASS zh en transfer
+PASS zh en retention
+PASS zh zh recognition
+PASS zh zh recall
+PASS zh zh listening
+PASS zh zh speaking
+PASS zh zh writing
+PASS zh zh spelling
+PASS zh zh reading
+PASS zh zh grammar
+PASS zh zh comprehension
+PASS zh zh application
+PASS zh zh transfer
+PASS zh zh retention
+PASS no uncaught errors or blocked writes
+TOTAL 86

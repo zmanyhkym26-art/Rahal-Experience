@@ -1,0 +1,11 @@
+TMPDIR='<home>/Documents/Codex/2026-12-16/hermes-agent/data/cache/scratch' PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 python tests/compare31.py --old
+Exit: 1
+version 3.0.0
+UI guard (missing recent) accepted? False
+writing and recognition {'first': ['en:w:0:0'], 'after': [], 'weak': [], 'xp': 20}
+real review ['choice', False, False]
+Traceback (most recent call last):
+  File "<V3.1>\tests\compare31.py", line 9, in <module>
+    assert b.ev('R.sum().queue.includes("en:w:0:0") && !!document.querySelector("#answer") && !R.box.blocked'), 'recognition success lost writing task or lowered review mode'
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: recognition success lost writing task or lowered review mode

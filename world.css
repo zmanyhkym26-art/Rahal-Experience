@@ -1,0 +1,32 @@
+/* Decorative plates: controls and labels live in the host, not in the SVG. */
+.rw-world {
+  display: block;
+  width: 100%;
+  height: auto;
+  isolation: isolate;
+  pointer-events: none;
+  overflow: hidden;
+}
+.rw-world .rw-dash { animation: rw-current 1.8s linear infinite; }
+.rw-world .rw-voyage { animation: rw-crossing 12s linear -5s infinite; }
+.rw-world .rw-halo { animation: rw-glow 3s ease-in-out infinite alternate; }
+.rw-world .rw-bob { animation: rw-bob 3.8s ease-in-out infinite alternate; }
+.rw-world .rw-cloud { animation: rw-breeze 15s ease-in-out infinite alternate; }
+.rw-world .rw-float { animation: rw-lift 4s ease-in-out infinite alternate; }
+.rw-world .rw-light { animation: rw-glow 2.6s ease-in-out infinite alternate; }
+
+@keyframes rw-current { to { stroke-dashoffset: -19; } }
+@keyframes rw-crossing {
+  0% { offset-distance: 25%; opacity: 0; }
+  9%, 91% { opacity: 1; }
+  100% { offset-distance: 75%; opacity: 0; }
+}
+@keyframes rw-bob { to { transform: translateY(-3px) rotate(-1.7deg); } }
+@keyframes rw-breeze { to { transform: translateX(14px); } }
+@keyframes rw-lift { to { transform: translateY(-8px); } }
+@keyframes rw-glow { to { opacity: .58; } }
+
+[data-motion="off"] .rw-world * { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .rw-world * { animation: none !important; }
+}

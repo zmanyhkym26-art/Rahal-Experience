@@ -1,0 +1,7 @@
+TMPDIR='<home>/Documents/Codex/2026-12-16/hermes-agent/data/cache/scratch' PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 python tests/profiles31.py
+Exit: 1
+Traceback (most recent call last):
+  File "<V3.1>\tests\profiles31.py", line 5, in <module>
+    assert ev('document.querySelectorAll("[data-act=learner]").length===4'),'profile selector not visible'
+           ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: profile selector not visible

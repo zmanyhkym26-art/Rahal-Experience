@@ -1,0 +1,16 @@
+TMPDIR='<home>/Documents/Codex/2026-12-16/hermes-agent/data/cache/scratch' PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 python tests/bridge31.py
+Exit: 0
+PASS source has a real reward before device transfer
+PASS no writes and identical state: progress.en.recent
+PASS no writes and identical state: progress.zh.events
+PASS no writes and identical state: progress.en.records.en-write.skills
+PASS no writes and identical state: attempts.en:solo:station:en-listen.r
+PASS no writes and identical state: progress.en.records.en-write.skills.0.due
+PASS truncated file rejected
+PASS quota fault does not mutate the session
+PASS accepted on a different browser profile
+PASS restore and calculate progress after a cold start
+PASS resume and grade without paying for a transcript
+PASS invalid and valid files both leave an occupied profile byte-identical
+PASS accept genuine V3.0 sample in an empty slot
+PASS V3.0 migration cold-start, both languages and writing draft

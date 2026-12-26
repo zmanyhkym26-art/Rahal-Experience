@@ -1,0 +1,143 @@
+$ node tests/content31.test.cjs
+TAP version 13
+# Subtest: 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+ok 1 - 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+  ---
+  duration_ms: 11.6668
+  ...
+# Subtest: 365 independent numeric readings: initials, finals, mark position and neutral tones
+ok 2 - 365 independent numeric readings: initials, finals, mark position and neutral tones
+  ---
+  duration_ms: 7.9799
+  ...
+# Subtest: 730 word IDs: choice and writing answers against the separate table
+ok 3 - 730 word IDs: choice and writing answers against the separate table
+  ---
+  duration_ms: 49.0288
+  ...
+# Subtest: 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+ok 4 - 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+  ---
+  duration_ms: 15.7862
+  ...
+# Subtest: 10 stories: 30 independent meanings with line references, 60 graded answers
+ok 5 - 10 stories: 30 independent meanings with line references, 60 graded answers
+  ---
+  duration_ms: 7.1357
+  ...
+# Subtest: time before the mountain trip, pencil and school size are unambiguous
+not ok 6 - time before the mountain trip, pencil and school size are unambiguous
+  ---
+  duration_ms: 3.5038
+  location: 'tests\\content31.test.cjs:125:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /had never climbed/. Input:
+    
+    'I have visited the sea twice, but I have never climbed a mountain.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'I have visited the sea twice, but I have never climbed a mountain.'
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (tests\content31.test.cjs:127:10)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: where 哪里 has the same teaching reading across dialogues
+not ok 7 - where 哪里 has the same teaching reading across dialogues
+  ---
+  duration_ms: 0.2578
+  location: 'tests\\content31.test.cjs:135:1'
+  failureType: 'testCodeFailure'
+  error: '词典在哪里？ cídiǎn zài nǎli'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (tests\content31.test.cjs:138:35)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: no full solution in writing placeholders or ordering instructions; polite order is unique
+not ok 8 - no full solution in writing placeholders or ordering instructions; polite order is unique
+  ---
+  duration_ms: 0.2406
+  location: 'tests\\content31.test.cjs:141:1'
+  failureType: 'testCodeFailure'
+  error: 'zh-write-pinyin'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (tests\content31.test.cjs:143:52)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: four distinct tones: native listening stimuli, not a spoken answer key
+not ok 9 - four distinct tones: native listening stimuli, not a spoken answer key
+  ---
+  duration_ms: 5.2255
+  location: 'tests\\content31.test.cjs:154:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+        'tq1',
+        1,
+    +   '妈，mā，第一声',
+    -   '妈',
+        'mā'
+      ]
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 'tq1'
+    1: 1
+    2: '妈'
+    3: 'mā'
+  actual:
+    0: 'tq1'
+    1: 1
+    2: '妈，mā，第一声'
+    3: 'mā'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (tests\content31.test.cjs:160:12)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 5
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 174.4468
+exit: 1

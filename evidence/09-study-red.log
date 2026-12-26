@@ -1,0 +1,10 @@
+TMPDIR='<home>/Documents/Codex/2026-12-16/hermes-agent/data/cache/scratch' PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 python tests/study31.py
+Exit: 1
+Traceback (most recent call last):
+  File "<V3.1>\tests\study31.py", line 10, in <module>
+    ok(ev('document.querySelectorAll("[data-study-day]").length===7'),'teen seven-day schedule')
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<V3.1>\tests\study31.py", line 5, in ok
+    assert condition,name
+           ^^^^^^^^^
+AssertionError: teen seven-day schedule

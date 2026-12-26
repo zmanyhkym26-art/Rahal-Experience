@@ -1,0 +1,32 @@
+node --test tests/lab31.test.cjs
+Exit: 0
+TAP version 13
+# Subtest: independent answer key: retrieve, spell and apply in unseen situations, in both languages
+ok 1 - independent answer key: retrieve, spell and apply in unseen situations, in both languages
+  ---
+  duration_ms: 6.1163
+  ...
+# Subtest: selecting a dialogue option is application, never speaking; speaking requires a listener, with no automated credit
+ok 2 - selecting a dialogue option is application, never speaking; speaking requires a listener, with no automated credit
+  ---
+  duration_ms: 14.7383
+  ...
+# Subtest: explicit hints are distinct from retries; a repeated spelling mistake has a specific intervention
+ok 3 - explicit hints are distinct from retries; a repeated spelling mistake has a specific intervention
+  ---
+  duration_ms: 10.9479
+  ...
+# Subtest: rolling seven-day plan follows results, schedules exact skills, and alternates unseen situations
+ok 4 - rolling seven-day plan follows results, schedules exact skills, and alternates unseen situations
+  ---
+  duration_ms: 14.3572
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 342.2263

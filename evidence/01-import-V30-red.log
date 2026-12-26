@@ -1,0 +1,52 @@
+V30=1 node --test tests/import31.test.cjs
+Exit: 1
+TAP version 13
+# { accepted: true, stored: 1, usable: false }
+# Subtest: missing progress.en.recent is rejected before committing any bytes
+not ok 1 - missing progress.en.recent is rejected before committing any bytes
+  ---
+  duration_ms: 26.333
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\import31.test.cjs:7:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+    +   true,
+    +   1,
+    +   false
+    -   false,
+    -   0,
+    -   true
+      ]
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: false
+    1: 0
+    2: true
+  actual:
+    0: true
+    1: 1
+    2: false
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\import31.test.cjs:10:56)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    node:internal/test_runner/harness:247:12
+    node:internal/process/task_queues:140:7
+    AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    AsyncResource.runMicrotask (node:internal/process/task_queues:137:8)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 329.1444

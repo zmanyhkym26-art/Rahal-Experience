@@ -1,0 +1,216 @@
+[
+  {
+    "test": "No write on startup",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Zero streak and XP on empty profile",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Draft, hint flag and seed survive reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Age vs visual mode, no lost draft after preferences",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Focus returned on Escape",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Independent attempts by language and track",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Helpful feedback after typo",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "No second check after answer",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Last station is not a full lesson",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Results survive refresh",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Assisted answer not mastered in family view",
+    "ok": true,
+    "detail": [
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "test": "Weaker replay preserves independent mastery, no duplicate XP",
+    "ok": true,
+    "detail": 20
+  },
+  {
+    "test": "Missing audio offers text",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "No credit for a silent guess",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Transcript counts as support even after closing",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "en placement cannot credit mastery or modify review",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "en multi-skill lesson with transcript and three-turn conversation",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "en stage test has 15 items and recorded result",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "en story check",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "zh placement cannot credit mastery or modify review",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "zh multi-skill lesson with transcript and three-turn conversation",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "zh stage test has 15 items and recorded result",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "zh story check",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Reject incorrect first stroke",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Correct stroke sequence",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Four tones fallback",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Dictionary search",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Card flip",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Catalogue lesson complete",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Adult hides guide and decorations, progress persists",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Profile still writable",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Existing profile rejects import",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Fresh device restores checkpoint",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Restored exact attempt, answer and serial",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "No uncaught runtime errors",
+    "ok": true,
+    "detail": []
+  },
+  {
+    "test": "No external assets",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "getItem error: session usable, storage locked",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Intact stored bytes on getItem",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "setItem error: session usable, storage locked",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Intact stored bytes on setItem",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Recovery returns to saved attempt",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "test": "Bad JSON not replaced",
+    "ok": true,
+    "detail": ""
+  }
+]

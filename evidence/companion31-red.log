@@ -1,0 +1,12 @@
+[RED · Localized buttons] python -B tests/companion31.py
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['picker()']
+Traceback (most recent call last):
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31.py", line 59, in <module>
+    boot(tab)
+    ~~~~^^^^^
+  File "<home>\Downloads\Rahal-Design-Exploration\models\experience-v3.1\tests\companion31.py", line 35, in boot
+    assert b.ev("typeof globalThis.Companion?.picker === 'function'"), 'Missing Companion.picker()'
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Missing Companion.picker()
+exit=1
+

@@ -1,0 +1,105 @@
+python -B tests/companion31_art.py Artwork.test_previews
+test_previews (__main__.Artwork.test_previews) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.429s
+
+OK
+
+python -B tests/companion31_art.py Artwork.test_hidden Artwork.test_motion_opt_out
+test_hidden (__main__.Artwork.test_hidden) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+test_motion_opt_out (__main__.Artwork.test_motion_opt_out) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.317s
+
+OK
+
+python -B tests/companion31_art.py Artwork.test_greeting
+test_greeting (__main__.Artwork.test_greeting) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.188s
+
+OK
+
+python -B tests/companion31_art.py Artwork.test_writing_attention
+test_writing_attention (__main__.Artwork.test_writing_attention) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.485s
+
+OK
+
+python -B tests/companion31_art.py Artwork.test_feedback
+test_feedback (__main__.Artwork.test_feedback) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.150s
+
+OK
+
+python -B tests/companion31_art.py Artwork.test_studio
+test_studio (__main__.Artwork.test_studio) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+{'width': 1280, 'checks': 59, 'failures': []}
+{'width': 320, 'checks': 59, 'failures': []}
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.690s
+
+OK
+
+python -B tests/companion31_art.py 
+test_feedback (__main__.Artwork.test_feedback) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+test_greeting (__main__.Artwork.test_greeting) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+test_hidden (__main__.Artwork.test_hidden) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+test_motion_opt_out (__main__.Artwork.test_motion_opt_out) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+test_previews (__main__.Artwork.test_previews) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+Preview layouts: 60 minimum button width: 80.09375
+ok
+test_studio (__main__.Artwork.test_studio) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+{'width': 1280, 'checks': 59, 'failures': []}
+{'width': 320, 'checks': 59, 'failures': []}
+ok
+test_writing_attention (__main__.Artwork.test_writing_attention) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: ['companion.css', 'companion.js', 'picker()']
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 16.029s
+
+OK
+
+python -B tests/companion31_art.py 
+test_feedback (__main__.Artwork.test_feedback) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: none
+ok
+test_greeting (__main__.Artwork.test_greeting) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: none
+ok
+test_hidden (__main__.Artwork.test_hidden) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: none
+ok
+test_motion_opt_out (__main__.Artwork.test_motion_opt_out) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: none
+ok
+test_previews (__main__.Artwork.test_previews) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: none
+Preview layouts: 60 minimum button width: 80.09375
+ok
+test_studio (__main__.Artwork.test_studio) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: none
+{'width': 1280, 'checks': 59, 'failures': []}
+{'width': 320, 'checks': 59, 'failures': []}
+ok
+test_writing_attention (__main__.Artwork.test_writing_attention) ... Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | in-memory hooks: none
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 16.720s
+
+OK
+

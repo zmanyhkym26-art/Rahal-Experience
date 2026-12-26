@@ -1,0 +1,18 @@
+node --test tests/import31.test.cjs
+Exit: 0
+TAP version 13
+# { accepted: false, stored: 0, usable: true }
+# Subtest: missing progress.en.recent is rejected before committing any bytes
+ok 1 - missing progress.en.recent is rejected before committing any bytes
+  ---
+  duration_ms: 22.3803
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 305.3161

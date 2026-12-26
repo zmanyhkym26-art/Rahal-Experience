@@ -1,0 +1,53 @@
+/* One segmented control, using the current look's colors and type. */
+.switch.companion-picker {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  gap: 4px;
+  margin-block: 10px 0;
+}
+.companion-picker button {
+  position: relative;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 3px;
+}
+.companion-picker button > svg {
+  position: absolute;
+  inset-block-start: 4px;
+  inset-inline-end: 4px;
+  width: 1em;
+  height: 1em;
+  stroke-width: 2.6;
+}
+.companion-art { width: min(100%, 100px); direction: ltr; }
+/* Let the existing puppets greet once, then settle. */
+.companion-art .suhail [data-part] { animation-iteration-count: 1; }
+.companion-art .suhail [data-part="palm-r"] { animation-delay: 0s; }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion="on"] :is(.intro-art, .landscape) .suhail[data-mood="welcome"] {
+    transform-origin: 50% 92%;
+    animation: companion-hello .48s var(--suhail-ease);
+  }
+  /* Add a small lean without overwriting the rig's own SVG pose. */
+  [data-motion="on"] .companion .suhail[data-mood="write"] [data-part="head"] {
+    transition-property: transform, translate;
+  }
+  [data-motion="on"] .task:has(> #answer:focus) + .companion .suhail[data-mood="write"] [data-part="head"] {
+    translate: 0 5px;
+  }
+  [data-motion="on"] .companion .suhail:is([data-mood="gentle"], [data-mood="encourage"]) [data-part="head"] {
+    animation: companion-nod .5s ease-in-out;
+  }
+  [data-motion="on"] .companion .suhail[data-mood="encourage"] [data-part="head"] {
+    --nod: -6px;
+  }
+  @keyframes companion-nod {
+    42% { translate: 0 var(--nod, 5px); }
+  }
+  @keyframes companion-hello {
+    from { transform: translateY(2%) rotate(-2deg) scale(.98); }
+    60% { transform: rotate(.7deg); }
+  }
+}

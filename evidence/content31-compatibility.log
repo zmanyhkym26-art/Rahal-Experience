@@ -1,0 +1,198 @@
+# نسخة اختبار مستقلة فُكّت في مجلد مؤقت بلا إصدارات مجاورة.
+ZIP: content.js, curriculum.js, tests/content31.test.cjs, tests/content31.answers.json, tests/content31.words.tsv, lab.js
+$ node tests/content31.test.cjs
+TAP version 13
+# Subtest: 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+ok 1 - 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+  ---
+  duration_ms: 13.8444
+  ...
+# Subtest: 365 independent numeric readings: initials, finals, mark position and neutral tones
+ok 2 - 365 independent numeric readings: initials, finals, mark position and neutral tones
+  ---
+  duration_ms: 12.9587
+  ...
+# Subtest: 730 word IDs: choice and writing answers against the separate table
+ok 3 - 730 word IDs: choice and writing answers against the separate table
+  ---
+  duration_ms: 57.6638
+  ...
+# Subtest: 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+ok 4 - 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+  ---
+  duration_ms: 13.0221
+  ...
+# Subtest: 10 stories: 30 independent meanings with line references, 60 graded answers
+ok 5 - 10 stories: 30 independent meanings with line references, 60 graded answers
+  ---
+  duration_ms: 5.2011
+  ...
+# Subtest: time before the mountain trip, pencil and school size are unambiguous
+ok 6 - time before the mountain trip, pencil and school size are unambiguous
+  ---
+  duration_ms: 0.5442
+  ...
+# Subtest: where 哪里 has the same teaching reading across dialogues
+ok 7 - where 哪里 has the same teaching reading across dialogues
+  ---
+  duration_ms: 0.7828
+  ...
+# Subtest: no full solution in writing placeholders or ordering instructions; polite order is unique
+ok 8 - no full solution in writing placeholders or ordering instructions; polite order is unique
+  ---
+  duration_ms: 1.3747
+  ...
+# Subtest: four distinct tones: native listening stimuli, not a spoken answer key
+ok 9 - four distinct tones: native listening stimuli, not a spoken answer key
+  ---
+  duration_ms: 1.4665
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 169.0729
+exit: 0
+
+# اختبارات التوافق من جذر الإصدار
+$ node --test tests/content31.test.cjs tests/course.test.cjs tests/learning.test.cjs tests/edge.test.cjs
+TAP version 13
+# Subtest: 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+ok 1 - 60 units / 365 Arabic cues → English and simplified Chinese, no row moves
+  ---
+  duration_ms: 11.8615
+  ...
+# Subtest: 365 independent numeric readings: initials, finals, mark position and neutral tones
+ok 2 - 365 independent numeric readings: initials, finals, mark position and neutral tones
+  ---
+  duration_ms: 9.1088
+  ...
+# Subtest: 730 word IDs: choice and writing answers against the separate table
+ok 3 - 730 word IDs: choice and writing answers against the separate table
+  ---
+  duration_ms: 53.0689
+  ...
+# Subtest: 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+ok 4 - 13 base items, including both 3-turn dialogues: resolve by text, not answer position
+  ---
+  duration_ms: 12.0362
+  ...
+# Subtest: 10 stories: 30 independent meanings with line references, 60 graded answers
+ok 5 - 10 stories: 30 independent meanings with line references, 60 graded answers
+  ---
+  duration_ms: 5.8469
+  ...
+# Subtest: time before the mountain trip, pencil and school size are unambiguous
+ok 6 - time before the mountain trip, pencil and school size are unambiguous
+  ---
+  duration_ms: 0.8093
+  ...
+# Subtest: where 哪里 has the same teaching reading across dialogues
+ok 7 - where 哪里 has the same teaching reading across dialogues
+  ---
+  duration_ms: 0.7253
+  ...
+# Subtest: no full solution in writing placeholders or ordering instructions; polite order is unique
+ok 8 - no full solution in writing placeholders or ordering instructions; polite order is unique
+  ---
+  duration_ms: 1.0854
+  ...
+# Subtest: four distinct tones: native listening stimuli, not a spoken answer key
+ok 9 - four distinct tones: native listening stimuli, not a spoken answer key
+  ---
+  duration_ms: 1.613
+  ...
+# Subtest: five stages, 60 lessons in both languages, word keys reversible across stages
+ok 10 - five stages, 60 lessons in both languages, word keys reversible across stages
+  ---
+  duration_ms: 41.7822
+  ...
+# Subtest: more demanding prompts as performance improves; no age input
+ok 11 - more demanding prompts as performance improves; no age input
+  ---
+  duration_ms: 0.6181
+  ...
+# Subtest: stable id correct at shuffled positions, both multi-step dialogues and marked pinyin
+ok 12 - stable id correct at shuffled positions, both multi-step dialogues and marked pinyin
+  ---
+  duration_ms: 3.2989
+  ...
+# Subtest: no writing solution leaked by localized prompt, no accidental punctuation rejection
+ok 13 - no writing solution leaked by localized prompt, no accidental punctuation rejection
+  ---
+  duration_ms: 0.5447
+  ...
+# Subtest: reject an invalid checkpoint before inserting an unfinished result
+ok 14 - reject an invalid checkpoint before inserting an unfinished result
+  ---
+  duration_ms: 14.9521
+  ...
+# Subtest: reject impossible placement stage, invalid exam score, unknown path and unchecked history values
+ok 15 - reject impossible placement stage, invalid exam score, unknown path and unchecked history values
+  ---
+  duration_ms: 3.6586
+  ...
+# Subtest: a day rollback cannot issue a lesson completion even with valid answers
+ok 16 - a day rollback cannot issue a lesson completion even with valid answers
+  ---
+  duration_ms: 1.8391
+  ...
+# Subtest: recommendation resolves to the missed item, not an unrelated first question
+ok 17 - recommendation resolves to the missed item, not an unrelated first question
+  ---
+  duration_ms: 3.8634
+  ...
+# Subtest: the five controls are on the illustrated island landing points
+ok 18 - the five controls are on the illustrated island landing points
+  ---
+  duration_ms: 3.607
+  ...
+# Subtest: cards actually call the vocabulary illustrator
+ok 19 - cards actually call the vocabulary illustrator
+  ---
+  duration_ms: 1.4664
+  ...
+# Subtest: only local subject engines, no outbound calls, commercial menus or links
+ok 20 - only local subject engines, no outbound calls, commercial menus or links
+  ---
+  duration_ms: 23.3888
+  ...
+# Subtest: station never a full lesson, replay and double submit rejected
+ok 21 - station never a full lesson, replay and double submit rejected
+  ---
+  duration_ms: 8.3791
+  ...
+# Subtest: hint/transcript locked; resume seed, draft and independent attempts across languages, themes and devices
+ok 22 - hint/transcript locked; resume seed, draft and independent attempts across languages, themes and devices
+  ---
+  duration_ms: 8.8055
+  ...
+# Subtest: placement does not record mastery, language levels independent, no retry inflation
+ok 23 - placement does not record mastery, language levels independent, no retry inflation
+  ---
+  duration_ms: 0.3501
+  ...
+# Subtest: feedback recovery is not independent; constrained reward and correct celebration
+ok 24 - feedback recovery is not independent; constrained reward and correct celebration
+  ---
+  duration_ms: 1.3326
+  ...
+# Subtest: no replacement of an unfinished attempt, wrong-language content refused
+ok 25 - no replacement of an unfinished attempt, wrong-language content refused
+  ---
+  duration_ms: 1.4187
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 383.6171
+exit: 0

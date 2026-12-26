@@ -1,0 +1,101 @@
+node --test tests/lab31.test.cjs
+Exit: 1
+TAP version 13
+# Subtest: independent answer key: retrieve, spell and apply in unseen situations, in both languages
+not ok 1 - independent answer key: retrieve, spell and apply in unseen situations, in both languages
+  ---
+  duration_ms: 7.0549
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\lab31.test.cjs:8:1'
+  failureType: 'testCodeFailure'
+  error: 'missing lab question'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\lab31.test.cjs:10:50)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    node:internal/test_runner/harness:247:12
+    node:internal/process/task_queues:140:7
+    AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    AsyncResource.runMicrotask (node:internal/process/task_queues:137:8)
+  ...
+# Subtest: selecting a dialogue option is application, never speaking; speaking requires a listener, with no automated credit
+not ok 2 - selecting a dialogue option is application, never speaking; speaking requires a listener, with no automated credit
+  ---
+  duration_ms: 43.1674
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\lab31.test.cjs:14:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(q)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\lab31.test.cjs:16:38)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: explicit hints are distinct from retries; a repeated spelling mistake has a specific intervention
+not ok 3 - explicit hints are distinct from retries; a repeated spelling mistake has a specific intervention
+  ---
+  duration_ms: 11.9298
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\lab31.test.cjs:19:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (<V3.1>\tests\lab31.test.cjs:22:9)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+# Subtest: rolling seven-day plan follows results, schedules exact skills, and alternates unseen situations
+not ok 4 - rolling seven-day plan follows results, schedules exact skills, and alternates unseen situations
+  ---
+  duration_ms: 0.9345
+  location: 'C:\\Users\\local-user\\Downloads\\Rahal-Design-Exploration\\models\\experience-v3.1\\tests\\lab31.test.cjs:25:1'
+  failureType: 'testCodeFailure'
+  error: 'L.week is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    plan (<V3.1>\tests\lab31.test.cjs:26:45)
+    TestContext.<anonymous> (<V3.1>\tests\lab31.test.cjs:26:75)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:764:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:492:18)
+    Test.postRun (node:internal/test_runner/test:860:19)
+    Test.run (node:internal/test_runner/test:806:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:492:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 0
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 334.8502

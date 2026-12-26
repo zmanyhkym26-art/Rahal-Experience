@@ -1,0 +1,30 @@
+(()=>{
+ const {s,L,A,C,K,box,day,loc,t,esc,I,mode,sum,plan,stage,title,skill,btn,link,row,pic,guide,speech,options,target,heading,back,opened,memory,panels,render,bandLabels}=R;
+const mood=(q,a)=>a.phase==='retry'?'gentle':a.phase==='checked'?(a.history.at(-1)?.correct?'encourage':'explain'):a.shown?'explain':({listening:'listen',dialogue:'think',order:'think',comprehension:'read',writing:'write',matching:'explore'})[q.type]||'explore';
+ function input(a,q){const r=a.r;
+ if(q.type==='matching'){const right=A.shuffle(q.pairs.map(x=>x.right),a.seed);return `<div class="matches">${q.pairs.map(p=>`<label><bdi>${esc(p.left)}</bdi><select data-left="${esc(p.left)}"><option value="">—</option>${right.map(w=>`<option ${r.matching[p.left]===w?'selected':''}>${esc(w)}</option>`).join('')}</select></label>`).join('')}</div>`}
+ if(q.type==='order')return `<div dir="ltr" class="order"><div class="built">${esc(r.orderedTokens.join(s.lang==='zh'?'':' '))||'…'}</div>${row(...A.getShuffledOptions({options:q.tokens,id:q.id},a.seed).map(tok=>btn('token',tok,esc(tok),'',r.orderedTokens.includes(tok)?'disabled':'')),btn('undo','',I('back')+t('undo'),'quiet'))}</div>`;
+ if(q.type==='writing')return `<input type="text" spellcheck="false" autocomplete="off" autocapitalize="off" id="answer" maxlength="180" dir="auto" value="${esc(r.writing)}" placeholder="${t('answer')}" aria-label="${t('answer')}">`;
+ const turn=q.turns?.[a.turn],sel=turn?r.dialogueSelections[a.turn]:r.selectedOptionId;
+ const dialogue=turn?`<div class="conversation" dir="auto">${q.turns.slice(0,a.turn+1).map((tr,i)=>`<p>${esc(tr.line)}</p>${i<a.turn?`<p class="me">${esc(tr.options.find(o=>o.id===tr.correctOptionId).text)}</p>`:''}`).join('')}${speech(turn.line)}</div>`:'';
+ return `${dialogue}<div class="answers ${turn?'vertical':''}">${A.getShuffledOptions(turn?{...turn,id:q.id+a.turn}:q,a.seed).map(o=>btn('pick',o.id,`<bdi>${esc(loc(o.text))}</bdi>`,o.id===sel?'on':'',`aria-pressed="${o.id===sel}"`)).join('')}</div>`}
+ function feedback(a,q){const success=a.phase==='checked'&&a.history.at(-1).correct;
+ let reason=loc(q.explain);if(!success&&q.domain!=='speaking')reason=A.explainMistake(q,a.r,s.ui)?.reason||reason;
+ const info=TutorGateway.explain({band:s.profile.age,reason,tip:loc(q.explain)});
+ return `<div role="status" tabindex="-1" id="feedback" class="feedback ${success?'good':'soft'}"><h2>${success?t('correct'):t(info.key)}</h2><p dir="auto">${esc(success?loc(q.explain):info.body)}</p>${mode().age==='kid'?speech(success?t('excellent'):t('gentle'),s.ui):''}</div>${a.phase==='retry'?btn('retry','',I('retry')+t('retry'),'primary'):btn('next','',t(a.i===a.ids.length-1?'finish':'next')+I('arrow'),'primary')}`}
+ function learn(){const a=opened(),q=L.question(a),listening=q.type==='listening';
+ const young=mode().age==='kid',asking=a.phase==='ask';const prefix=q.scene&&q.type!=='listening'&&q.type!=='writing'?Art.sceneSVG(q.scene,esc(loc(q.title))):'';
+ const left=`<aside class="companion">${guide(mood(q,a))}${prefix}</aside>`;
+ const head=`<div class="line lessonTop">${btn('back','',I('back')+t('exit'),'quiet')}<progress max="${a.ids.length}" value="${a.history.length}" aria-label="${t('progress')}"></progress><bdi>${a.i+1} / ${a.ids.length}</bdi></div>`;
+ return `<section class="lesson" data-question="${esc(q.id)}" data-kind="${a.kind}" data-phase="${a.phase}">${head}<div class="challenge"><article class="panel task"><small>${t(a.kind)} · ${esc(Study.name(L.domain(q)))} ${a.support?' · '+t('support'):''}</small>${a.kind==='placement'||a.kind==='exam'?`<p class="micro">${t(a.kind+'Note')}</p>`:''}<h1 dir="auto">${esc(loc(q.prompt))}</h1>
+ ${q.passage?`<blockquote dir="auto">${esc(q.passage)}</blockquote>`:''}
+ ${q.face?`<div class="wordface">${q.type!=='writing'&&young?R.glyph(q.unit,q.index):''}<bdi>${esc(q.face)}</bdi>${q.type!=='writing'?speech(q.say):''}</div>`:''}
+ ${asking?`${young?speech(loc(q.prompt),s.ui,'instructions','quiet'):''}${listening?row(speech(q.audioText,s.lang,'listen','tint'),speech(q.audioText,s.lang,'slow'),btn('text','',I('read')+t('text'),'quiet',`aria-expanded="${a.opened}"`))+(a.opened?`<p class="hint" dir="auto">${esc(q.transcript)}</p>`:''):''}
+ ${input(a,q)}${a.shown?`<p class="hint" dir="auto">${esc(loc(q.hint))}</p>`:''}<div class="line submit">${btn('hint','',I('hint')+t('hint'),'quiet',`aria-expanded="${a.shown}"`)}${btn('check','',I('check')+t('check'),'primary',L.ready(a)?'':'disabled')}</div>`:feedback(a,q)}
+ </article>${left}</div></section>`}
+ function results(){const a=opened(),o=L.outcome(a),isPlacement=a.kind==='placement',assessed=isPlacement||a.kind==='exam',m=mode(),p=s.placement[a.lang];
+ const group=ok=>a.history.filter(x=>x.independent===ok).map(x=>{const q=C.byId(x.id,a.level);return `<li dir="auto">${esc(q.say||loc(q.title))}</li>`}).join('');
+ return `<section class="panel result" data-complete="${o.complete}" data-kind="${a.kind}"><div class="resultTop">${guide(m.rewards&&o.stars>=2?'celebrate':'encourage')}<div><small>${t(a.kind)}</small><h1>${t(assessed?'results':o.complete?'complete':'ended')}</h1><bdi>${o.correct} / ${o.total} · ${o.independent} ${t('independent')}</bdi>${!assessed&&m.rewards?`<div class="stars" aria-label="${o.stars}/3">${[1,2,3].map(n=>`<span class="${n<=o.stars?'earned':''}">${I('star')}</span>`).join('')}</div><p>${t('xp')} +${o.xp} · ${t('practice')} +${o.practice}</p><small>${t('noRepeat')}</small>`:''}</div></div>
+ <div class="pair"><div><h2>${t('independent')}</h2><ul>${group(true)||t('empty')}</ul></div><div><h2>${t('needs')}</h2><ul>${group(false)||t('empty')}</ul></div></div><h2>${t(isPlacement?'suggest':'nextUp')}</h2>${row(isPlacement?btn('suggest',p.stage,loc(K.stages[p.stage]),'primary'):o.independent<o.total?btn('recover','',t('review'),'primary'):btn('daily','',t('now')+' · '+Study.name(Study.week()[0].skill),'primary'),link('progress','award'),link('home','home'))}</section>`}
+ Object.assign(panels,{learn,results});
+})();
